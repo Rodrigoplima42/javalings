@@ -1,0 +1,5 @@
+Na primeira vez que uma fruta aparece, o que o get devolve?
+~
+Quando a fruta ainda não está no mapa, a contagem deveria ser 0.
+~
+A linha certa é: int atual = contagem.getOrDefault(fruta, 0);

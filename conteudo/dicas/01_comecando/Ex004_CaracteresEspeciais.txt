@@ -1,0 +1,5 @@
+Na primeira linha, o Java acha que o texto terminou logo antes de oi.
+~
+Coloque uma barra invertida antes de cada aspa que faz parte do texto.
+~
+As linhas certas são: IO.println("Ela disse \"oi\""); e IO.println("C:\\java");

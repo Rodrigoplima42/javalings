@@ -1,0 +1,5 @@
+fatorial(1) chama fatorial(0), que chama fatorial(-1)... e isso nunca acaba.
+~
+Antes da última linha, trate o caso mais simples: o fatorial de 1 é 1.
+~
+Acrescente: if (n <= 1) { return 1; }

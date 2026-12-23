@@ -1,0 +1,5 @@
+nome = nome guarda o parâmetro nele mesmo. O atributo continua vazio (null).
+~
+Deixe claro que o lado esquerdo é o atributo do objeto.
+~
+A linha certa é: this.nome = nome;

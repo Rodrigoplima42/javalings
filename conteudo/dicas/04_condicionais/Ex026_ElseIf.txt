@@ -1,0 +1,5 @@
+Siga o caminho da nota 10: qual é a primeira condição verdadeira?
+~
+A condição mais exigente precisa vir primeiro.
+~
+Teste nesta ordem: nota >= 9, depois nota >= 7, depois nota >= 5.

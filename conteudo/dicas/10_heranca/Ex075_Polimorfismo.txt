@@ -1,0 +1,5 @@
+Nem todo animal do sítio é um pato.
+~
+Use, no parâmetro e no for, o tipo que serve para todos eles.
+~
+Troque Pato por Animal nos dois lugares dentro de coro.

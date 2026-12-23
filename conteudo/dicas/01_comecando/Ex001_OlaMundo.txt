@@ -1,0 +1,5 @@
+Compare o fim da linha do IO.println com o fim de uma frase em português. O que falta?
+~
+Em Java, toda instrução termina com ponto e vírgula.
+~
+A linha certa é: IO.println("Olá, mundo!");

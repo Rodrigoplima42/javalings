@@ -1,0 +1,5 @@
+Em algumas linguagens a lista fica entre colchetes. Em Java, não.
+~
+Os colchetes ficam no tipo (int[]). Os valores ficam entre chaves.
+~
+A linha certa é: int[] notas = {7, 8, 9};

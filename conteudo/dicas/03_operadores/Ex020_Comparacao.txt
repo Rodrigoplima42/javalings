@@ -1,0 +1,5 @@
+Em um dos operadores, os símbolos estão na ordem errada. Consulte a tabela do enunciado.
+~
+"Diferente" se escreve !=. E quem tem exatamente 18 anos passa em idade > 18?
+~
+Use idade >= 18 e idade != 20.

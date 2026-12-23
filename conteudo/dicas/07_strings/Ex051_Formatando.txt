@@ -1,0 +1,5 @@
+A primeira lacuna recebe "Ana", e a segunda recebe 30. Os códigos combinam com isso?
+~
+%d só aceita números inteiros.
+~
+O texto certo é: "%s tem %d anos"

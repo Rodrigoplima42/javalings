@@ -1,0 +1,5 @@
+O método é void. Dá para guardar em uma variável o resultado de um método que não devolve nada?
+~
+Só chame o método. Depois dele, a lista numeros já está em ordem.
+~
+A linha certa é: Collections.sort(numeros);

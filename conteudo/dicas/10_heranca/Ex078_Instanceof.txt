@@ -1,0 +1,5 @@
+Para o compilador, coisa continua sendo Object, e Object não tem length().
+~
+Dê um nome depois de String no instanceof e use esse nome na linha seguinte.
+~
+Use if (coisa instanceof String texto) e depois texto.length().

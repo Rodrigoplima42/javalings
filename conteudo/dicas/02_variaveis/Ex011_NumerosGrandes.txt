@@ -1,0 +1,5 @@
+8 bilhões não cabem em um int. São duas mudanças na mesma linha.
+~
+Troque o tipo da variável. Depois, olhe como o número está escrito na linha do Teste.
+~
+A linha certa é: long populacao = 8_000_000_000L;

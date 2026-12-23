@@ -1,0 +1,5 @@
+O resultado foi 12, que é 1 + 2 + 4 + 5. Que coluna ficou de fora?
+~
+O laço de dentro está usando o número de linhas como se fosse o de colunas.
+~
+No laço de dentro, use coluna < matriz[linha].length.

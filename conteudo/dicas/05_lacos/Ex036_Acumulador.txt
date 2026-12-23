@@ -1,0 +1,5 @@
+somaAte(5) devolve 5, que é só o último número. O que houve com os anteriores?
+~
+Com =, cada volta apaga o valor antigo. Você quer acrescentar a ele.
+~
+Use soma += i;

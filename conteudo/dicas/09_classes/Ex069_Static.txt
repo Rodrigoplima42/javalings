@@ -1,0 +1,5 @@
+O main usa Robo.total: pelo nome da classe, e não por um robô específico.
+~
+O total precisa ser da classe inteira, e não de cada robô.
+~
+A linha certa é: static int total = 0;

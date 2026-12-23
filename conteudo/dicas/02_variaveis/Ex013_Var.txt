@@ -1,0 +1,5 @@
+Compare a declaração de linguagem com a de ano.
+~
+Para descobrir o tipo, o Java precisa ver o valor na mesma linha do var.
+~
+Junte as duas linhas em uma: var linguagem = "Java";

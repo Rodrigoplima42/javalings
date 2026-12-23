@@ -1,0 +1,5 @@
+O método é chamado três vezes, mas está vazio.
+~
+Dentro da classe, você pode usar o atributo valor diretamente.
+~
+Escreva dentro do método: valor++;

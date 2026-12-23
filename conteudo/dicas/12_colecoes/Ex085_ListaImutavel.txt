@@ -1,0 +1,5 @@
+O programa compila, mas o add falha: que tipo de lista é essa?
+~
+Coloque os itens de List.of dentro de um ArrayList novo.
+~
+A linha certa é: List<String> frutas = new ArrayList<>(List.of("maçã", "uva"));

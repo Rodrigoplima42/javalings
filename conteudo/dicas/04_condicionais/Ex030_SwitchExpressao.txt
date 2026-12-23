@@ -1,0 +1,5 @@
+O que o switch devolveria para "janeiro"?
+~
+Em vez de listar todos os outros meses, use o caso que cobre o que sobrou.
+~
+Acrescente: default -> 31;

@@ -1,0 +1,5 @@
+Os pares já foram separados. Falta um passo entre o filter e o toList.
+~
+O passo que transforma cada item é o map, e ele recebe uma lambda.
+~
+Acrescente: .map(n -> n * n)

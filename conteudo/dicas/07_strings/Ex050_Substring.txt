@@ -1,0 +1,5 @@
+As posições começam em 0, e a posição final não entra no pedaço.
+~
+O DDD ocupa as posições 0 e 1. O número começa na posição 2.
+~
+Use telefone.substring(0, 2) e telefone.substring(2).

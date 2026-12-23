@@ -1,0 +1,5 @@
+O laço começa em 3. A condição 3 <= 1 é verdadeira?
+~
+São duas mudanças: continuar enquanto i for maior ou igual a 1 e diminuir i a cada volta.
+~
+A linha certa é: for (int i = 3; i >= 1; i--) {

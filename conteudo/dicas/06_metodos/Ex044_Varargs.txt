@@ -1,0 +1,5 @@
+O método está declarado para receber exatamente um int.
+~
+Releia o enunciado: o que vai depois do tipo?
+~
+A linha certa é: int soma(int... numeros) {

@@ -1,0 +1,5 @@
+9.90 é um número inteiro?
+~
+O tipo de preco precisa aceitar casas decimais.
+~
+Troque int preco por double preco.

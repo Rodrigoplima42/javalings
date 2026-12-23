@@ -1,0 +1,5 @@
+O texto começa em uma linha e termina em outra, e aspas comuns não permitem isso.
+~
+Abra com """ e pule de linha antes de escrever Compras:
+~
+String lista = """ em uma linha, as três linhas do texto abaixo e """; logo depois de pão.

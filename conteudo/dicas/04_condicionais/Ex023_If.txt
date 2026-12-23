@@ -1,0 +1,5 @@
+O compilador diz qual símbolo esperava encontrar logo depois do if.
+~
+A condição precisa estar entre parênteses.
+~
+A linha certa é: if (idade >= 16) {

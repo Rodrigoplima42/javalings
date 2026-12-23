@@ -1,0 +1,5 @@
+Guardar o resultado em um double não adianta: a conta já foi feita antes, entre dois inteiros.
+~
+Transforme o 7 ou o 2 em um número decimal.
+~
+A conta certa é: 7 / 2.0

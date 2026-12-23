@@ -1,0 +1,5 @@
+A lambda está tentando mudar total, que foi declarado fora dela.
+~
+Troque o forEach por um for each comum, como no exercício 58.
+~
+Escreva: for (int n : numeros) { total += n; }

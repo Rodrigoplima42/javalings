@@ -1,0 +1,5 @@
+A classe usa T por toda parte, mas ninguém disse ao Java o que é T.
+~
+Declare o tipo genérico logo depois do nome da classe.
+~
+A linha certa é: class Caixa<T> {

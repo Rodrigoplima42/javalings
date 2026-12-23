@@ -1,0 +1,5 @@
+Leia o comentário em cima de cada linha e compare com o operador usado.
+~
+E é &&, OU é ||, NÃO é !.
+~
+As três expressões são: idade >= 18 && temCarteira, sabado || domingo e !chovendo.

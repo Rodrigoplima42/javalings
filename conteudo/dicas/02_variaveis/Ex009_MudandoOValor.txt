@@ -1,0 +1,5 @@
+A segunda linha tenta criar outra variável com o mesmo nome.
+~
+O tipo só aparece na primeira vez. Depois, basta o nome.
+~
+A segunda linha fica: pontos = 25;

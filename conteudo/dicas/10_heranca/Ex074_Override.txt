@@ -1,0 +1,5 @@
+O @Override está avisando que esse método não existe em Animal. Compare os nomes com atenção.
+~
+Java diferencia maiúsculas de minúsculas.
+~
+O nome certo é fazerSom, com S maiúsculo.

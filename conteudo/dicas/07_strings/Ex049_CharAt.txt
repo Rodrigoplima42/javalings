@@ -1,0 +1,5 @@
+"casa" tem tamanho 4. Existe alguma letra na posição 4?
+~
+Se a primeira posição é 0, a última é o tamanho menos 1.
+~
+A linha certa é: return texto.charAt(texto.length() - 1);

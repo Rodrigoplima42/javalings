@@ -1,0 +1,5 @@
+toUpperCase devolveu "ANA". Quem guardou esse resultado?
+~
+Guarde o texto novo na própria variável nome.
+~
+A linha certa é: nome = nome.toUpperCase();

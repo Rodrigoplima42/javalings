@@ -1,0 +1,5 @@
+Compare o for com o modelo do enunciado.
+~
+Outras linguagens usam a palavra in. Java usa um símbolo.
+~
+A linha certa é: for (String nome : nomes) {

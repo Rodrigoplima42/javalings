@@ -1,0 +1,5 @@
+O main usa dois atributos, mas a classe Livro só tem um.
+~
+Declare paginas dentro de Livro. Que tipo guarda 256?
+~
+Acrescente em Livro: int paginas;

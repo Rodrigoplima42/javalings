@@ -1,0 +1,5 @@
+Quanto vale contador na primeira volta? E na segunda?
+~
+Ninguém muda o contador, então a condição é sempre verdadeira.
+~
+Acrescente contador++; como última linha dentro do while.

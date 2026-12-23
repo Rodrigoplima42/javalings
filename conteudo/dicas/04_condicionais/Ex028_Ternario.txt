@@ -1,0 +1,5 @@
+O ternário tem três partes. Quantas há aqui?
+~
+Falta dizer qual é o valor quando a condição é falsa, depois de dois-pontos.
+~
+A linha certa é: return saldo >= 0 ? "positivo" : "negativo";

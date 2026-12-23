@@ -1,0 +1,5 @@
+Do jeito que está, o que é dividido por 2: a soma ou só a segunda nota?
+~
+Você precisa que a soma aconteça antes da divisão.
+~
+A conta certa é: (nota1 + nota2) / 2

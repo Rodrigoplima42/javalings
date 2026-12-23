@@ -1,0 +1,5 @@
+Compare String.toUpperCase com o exemplo do enunciado.
+~
+A referência a um método não usa ponto.
+~
+A linha certa é: .map(String::toUpperCase)

@@ -1,0 +1,5 @@
+Conte quantas linhas o programa imprime e quantas deveria imprimir.
+~
+"Eu ", "gosto de " e "Java" precisam sair na mesma linha. Qual comando não pula linha?
+~
+Troque println por print nas duas primeiras linhas do main.

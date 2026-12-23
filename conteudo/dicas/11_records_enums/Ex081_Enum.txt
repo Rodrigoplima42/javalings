@@ -1,0 +1,5 @@
+"GRANDE" entre aspas é uma String, e não um Tamanho.
+~
+O enum também precisa de um terceiro valor.
+~
+Use Tamanho.GRANDE no main e acrescente GRANDE à lista do enum.

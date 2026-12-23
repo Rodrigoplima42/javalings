@@ -1,0 +1,5 @@
+O if precisa de uma pergunta, mas sorteado = 7 é uma ordem.
+~
+Para perguntar se dois valores são iguais, use dois sinais de igual.
+~
+A linha certa é: if (sorteado == 7) {

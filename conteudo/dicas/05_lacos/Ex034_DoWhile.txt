@@ -1,0 +1,5 @@
+errou começa como false, então o while nem entra no bloco.
+~
+Mova a condição para depois do bloco e coloque do no começo.
+~
+A forma certa é: do { tentativas++; } while (errou);

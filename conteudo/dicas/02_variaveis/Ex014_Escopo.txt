@@ -1,0 +1,5 @@
+O Teste está fora das chaves em que mensagem nasceu.
+~
+Declare a variável antes do bloco e só dê o valor dentro dele.
+~
+Antes do bloco: String mensagem; Dentro dele: mensagem = "escrita dentro do bloco";

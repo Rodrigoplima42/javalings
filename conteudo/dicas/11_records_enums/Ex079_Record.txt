@@ -1,0 +1,5 @@
+O main usa um construtor com dois valores e um método x() que a classe não tem.
+~
+Em um record, os campos ficam entre parênteses, depois do nome.
+~
+Troque a classe inteira por: record Ponto(int x, int y) {}

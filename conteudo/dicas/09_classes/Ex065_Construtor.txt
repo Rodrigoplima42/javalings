@@ -1,0 +1,5 @@
+O construtor de Produto pede dois valores, e o new não passou nenhum.
+~
+Passe o nome e o preço, nessa ordem. Os valores estão nas linhas do Teste.
+~
+A linha certa é: Produto caneta = new Produto("Caneta", 2.5);

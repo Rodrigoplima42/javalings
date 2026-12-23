@@ -1,0 +1,5 @@
+Gato está vazio, mas Animal já tem tudo de que ele precisa.
+~
+Diga, na declaração de Gato, que ele herda de Animal.
+~
+A linha certa é: class Gato extends Animal {

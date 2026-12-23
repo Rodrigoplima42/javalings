@@ -1,0 +1,5 @@
+O main chama saudar() duas vezes, mas esse método não existe em lugar nenhum.
+~
+Crie o método fora das chaves do main. Ele não recebe nem devolve nada.
+~
+Escreva: void saudar() { IO.println("Bem-vindo!"); }

@@ -1,0 +1,5 @@
+Que números o programa imprime? Qual está faltando?
+~
+Quando i chega a 5, a condição i < 5 é falsa, e o laço para antes de imprimir.
+~
+Use i <= 5.

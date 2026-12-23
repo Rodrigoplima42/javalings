@@ -1,0 +1,5 @@
+rex foi declarado, mas ninguém criou o cachorro.
+~
+Use new com o nome da classe para criar o objeto na própria declaração.
+~
+A linha certa é: Cachorro rex = new Cachorro();

@@ -1,0 +1,5 @@
+Quem não tem cupom também está ganhando desconto. Por quê?
+~
+Só o IO.println pertence ao if. O desconto acontece sempre.
+~
+Coloque { depois de if (temCupom) e } depois da linha do desconto.

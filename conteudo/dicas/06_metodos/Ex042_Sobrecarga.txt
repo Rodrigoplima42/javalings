@@ -1,0 +1,5 @@
+O main chama area com um argumento e também com dois. Só a primeira versão existe.
+~
+Não mude o método que já existe: crie outro com o mesmo nome e dois parâmetros int.
+~
+Escreva: int area(int base, int altura) { return base * altura; }

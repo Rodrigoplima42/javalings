@@ -1,0 +1,5 @@
+Esse try não tem catch nem recurso. E quem está fechando a porta?
+~
+Diga ao try qual é o recurso que ele deve fechar.
+~
+A linha certa é: try (porta) {

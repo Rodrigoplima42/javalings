@@ -1,0 +1,5 @@
+Hoje, setIdade aceita qualquer número.
+~
+Só guarde o valor quando ele for zero ou mais.
+~
+Coloque a atribuição dentro de if (idade >= 0) { ... }

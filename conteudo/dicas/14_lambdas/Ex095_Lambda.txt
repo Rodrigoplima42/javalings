@@ -1,0 +1,5 @@
+A seta da lambda está diferente da que aparece no enunciado.
+~
+Em JavaScript e C# a seta é =>. Em Java, é outra.
+~
+A linha certa é: Function<Integer, Integer> dobro = n -> n * 2;

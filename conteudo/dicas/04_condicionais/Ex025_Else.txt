@@ -1,0 +1,5 @@
+O que o método devolve quando o número é 7? Hoje, nada.
+~
+Acrescente um else com um return dentro.
+~
+Depois da chave que fecha o if, escreva: else { return "ímpar"; }

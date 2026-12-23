@@ -1,0 +1,5 @@
+Compare os valores do enum com os cases do switch.
+~
+Falta tratar o AMARELO. O texto esperado está na linha do Teste.
+~
+Acrescente: case AMARELO -> "atenção";

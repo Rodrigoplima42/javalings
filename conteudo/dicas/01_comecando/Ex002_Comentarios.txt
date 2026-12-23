@@ -1,0 +1,5 @@
+O Java está tentando executar as anotações como se fossem código. Você precisa escondê-las dele.
+~
+Coloque // no começo da linha para ela virar comentário.
+~
+Para as duas últimas linhas, use // em cada uma, ou /* antes da primeira e */ depois da segunda.

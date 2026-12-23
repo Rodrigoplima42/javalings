@@ -1,0 +1,5 @@
+Aviao tem o método voar, mas não avisou que é um Voador.
+~
+Use implements na declaração da classe. Depois, veja o que o enunciado diz sobre public.
+~
+As linhas certas são: class Aviao implements Voador { e public String voar() {

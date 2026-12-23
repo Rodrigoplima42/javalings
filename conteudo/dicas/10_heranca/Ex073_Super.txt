@@ -1,0 +1,5 @@
+Pessoa só pode ser construída com um nome. Quem está passando esse nome?
+~
+Chame o construtor de Pessoa na primeira linha do construtor de Estudante.
+~
+Acrescente antes de this.curso = curso; a linha super(nome);

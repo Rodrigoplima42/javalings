@@ -1,0 +1,5 @@
+O resultado foi "Total: 1020". Os números foram colados, e não somados.
+~
+Faça a soma acontecer antes de se juntar ao texto.
+~
+Use parênteses: "Total: " + (cafe + bolo)

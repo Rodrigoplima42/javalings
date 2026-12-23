@@ -1,0 +1,5 @@
+Um StringBuilder ainda não é uma String. Que método devolve o texto pronto?
+~
+Depois disso, veja a direção do laço: para inverter, comece pela última letra.
+~
+Use for (int i = texto.length() - 1; i >= 0; i--) e return resultado.toString();

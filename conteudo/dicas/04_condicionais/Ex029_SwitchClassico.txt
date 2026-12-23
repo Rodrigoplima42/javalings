@@ -1,0 +1,5 @@
+Para o dia 1, nome recebe "domingo"... e depois, o que acontece?
+~
+Compare o case 1 com o case 2. Falta uma linha.
+~
+Acrescente break; depois de nome = "domingo";

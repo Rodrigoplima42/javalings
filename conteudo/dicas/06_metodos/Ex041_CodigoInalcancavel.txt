@@ -1,0 +1,5 @@
+O if nunca é alcançado, porque o método já terminou na linha de cima.
+~
+As linhas estão certas, só estão na ordem errada.
+~
+Passe return numero; para depois do if.

@@ -1,0 +1,5 @@
+O compilador avisa que haveria perda. Você precisa dizer que aceita essa perda.
+~
+Escreva o tipo desejado, entre parênteses, antes do valor.
+~
+A linha certa é: int reais = (int) preco;

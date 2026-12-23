@@ -1,0 +1,5 @@
+Com números negativos, o método devolve 0, que nem está no array.
+~
+O candidato inicial precisa ser um valor que esteja no array.
+~
+Comece com: int maior = numeros[0];

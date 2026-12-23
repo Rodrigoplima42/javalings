@@ -1,0 +1,5 @@
+int é um tipo primitivo e não pode ficar entre < >.
+~
+Procure no enunciado o tipo de objeto que corresponde a int.
+~
+A linha certa é: List<Integer> numeros = new ArrayList<>();

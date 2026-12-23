@@ -1,0 +1,5 @@
+Quantos arrays existem na memória? Só um, com dois nomes.
+~
+Crie um segundo array com o método citado no enunciado.
+~
+A linha certa é: int[] copia = original.clone();

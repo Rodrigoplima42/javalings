@@ -1,0 +1,5 @@
+proximo é long, mas a conta é feita antes, entre dois ints.
+~
+Se um dos lados da soma for long, a conta inteira é feita em long.
+~
+Troque 1 por 1L.

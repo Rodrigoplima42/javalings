@@ -1,0 +1,5 @@
+O método tem um return com valor, mas a primeira linha dele diz outra coisa.
+~
+De que tipo é numero * numero?
+~
+Troque void por int.

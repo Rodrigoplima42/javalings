@@ -1,0 +1,5 @@
+Os textos são iguais, mas são dois objetos diferentes.
+~
+Troque o == pelo método que compara o conteúdo.
+~
+A linha certa é: return senha.equals("java123");

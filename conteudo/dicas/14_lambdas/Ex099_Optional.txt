@@ -1,0 +1,5 @@
+Nenhum nome começa com z, então a caixa está vazia.
+~
+Troque get() pelo método que aceita um valor reserva.
+~
+A linha certa é: return achado.orElse("ninguém");

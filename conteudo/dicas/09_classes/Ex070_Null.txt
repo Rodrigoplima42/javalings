@@ -1,0 +1,5 @@
+O que vale amigo.apelido quando ninguém deu um apelido?
+~
+Antes de chamar length(), verifique se o apelido é null.
+~
+Acrescente no começo do método: if (amigo.apelido == null) { return 0; }

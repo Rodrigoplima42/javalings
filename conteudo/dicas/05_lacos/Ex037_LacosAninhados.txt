@@ -1,0 +1,5 @@
+A linha 1 tem 1 estrela, a linha 2 tem 2... De que variável depende o número de estrelas?
+~
+Troque o 4 do laço de dentro por essa variável. E, no fim de cada linha, pule para a próxima.
+~
+Use estrela <= linha no laço de dentro e IO.println(); no lugar do TODO.

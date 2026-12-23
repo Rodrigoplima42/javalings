@@ -1,0 +1,5 @@
+Leia os comentários ao lado de cada comando. Eles descrevem o que o comando faz?
+~
+"Chega" é encerrar o laço. "Vai para o próximo" é pular uma volta.
+~
+Troque os dois de lugar: break quando i > 10, continue quando i é par.

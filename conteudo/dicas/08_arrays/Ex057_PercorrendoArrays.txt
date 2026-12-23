@@ -1,0 +1,5 @@
+Quais valores i assume? Todos existem como posição no array?
+~
+numeros.length é 3, mas a última posição é 2. O laço vai uma volta além.
+~
+Use i < numeros.length.

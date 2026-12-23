@@ -1,0 +1,5 @@
+A barra dá o resultado da divisão, mas aqui interessa o que sobra dela.
+~
+Troque o operador / pelo operador de resto nas duas contas.
+~
+Use 17 % 5 e 10 % 2 == 0.

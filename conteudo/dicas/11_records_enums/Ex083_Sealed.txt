@@ -1,0 +1,5 @@
+Forma permite dois tipos, mas o switch só trata um.
+~
+Siga o modelo do case Quadrado q, com um nome para o retângulo.
+~
+Acrescente: case Retangulo r -> r.base() * r.altura();

@@ -1,0 +1,5 @@
+Com duas Strings, o + junta os textos em vez de somar.
+~
+Converta cada texto em int antes de somar.
+~
+A conta certa é: Integer.parseInt(a) + Integer.parseInt(b)

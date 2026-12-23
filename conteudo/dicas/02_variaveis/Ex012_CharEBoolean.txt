@@ -1,0 +1,5 @@
+Tudo o que está entre aspas duplas é String, mesmo que tenha uma letra só.
+~
+Use aspas simples para o char.
+~
+As linhas certas são: char inicial = 'J'; e boolean aprovado = true;

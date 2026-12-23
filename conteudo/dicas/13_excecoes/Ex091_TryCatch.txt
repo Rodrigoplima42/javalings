@@ -1,0 +1,5 @@
+Leia, na saída do programa, o nome da exceção que o derrubou.
+~
+Coloque o return dentro de um try e capture NumberFormatException.
+~
+try { return Integer.parseInt(texto); } catch (NumberFormatException e) { return -1; }

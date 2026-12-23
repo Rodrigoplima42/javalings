@@ -1,0 +1,5 @@
+A variável pontos existe, mas quanto ela vale?
+~
+Você pode dar o valor na mesma linha da declaração, usando =.
+~
+A linha certa é: int pontos = 100;

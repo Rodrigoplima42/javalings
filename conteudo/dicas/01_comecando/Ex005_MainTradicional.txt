@@ -1,0 +1,5 @@
+Nomes de classe em Java começam com letra maiúscula.
+~
+O comando que escreve e pula linha tem o mesmo nome que você usou com IO.
+~
+A linha certa é: System.out.println("Formato tradicional");

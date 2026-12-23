@@ -1,0 +1,5 @@
+Forma exige um método que Quadrado ainda não tem.
+~
+Escreva em Quadrado um método area que devolve int.
+~
+Acrescente: @Override int area() { return lado * lado; }

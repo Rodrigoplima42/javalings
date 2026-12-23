@@ -1,0 +1,5 @@
+Uma variável final não pode receber um segundo valor.
+~
+Coloque o valor certo direto na declaração.
+~
+Use final double PI = 3.14159; e apague a linha seguinte.

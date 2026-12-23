@@ -1,0 +1,5 @@
+O método retirar pode lançar uma exceção, mas não avisa isso a ninguém.
+~
+O aviso vai na primeira linha do método, depois dos parâmetros. Veja como o main faz.
+~
+A linha certa é: int retirar(int estoque) throws EstoqueVazio {

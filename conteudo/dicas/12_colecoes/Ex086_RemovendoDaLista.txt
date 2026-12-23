@@ -1,0 +1,5 @@
+O laço altera a lista que está percorrendo. Já existe uma lista vazia à espera dos positivos.
+~
+Em vez de remover os negativos de numeros, adicione os outros em positivos.
+~
+Dentro do for: if (n >= 0) { positivos.add(n); }

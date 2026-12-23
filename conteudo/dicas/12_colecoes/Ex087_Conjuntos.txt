@@ -1,0 +1,5 @@
+A lista guarda os nomes repetidos, por isso o tamanho é 5.
+~
+Troque a lista por uma coleção que não aceita repetição. São duas mudanças na mesma linha.
+~
+A linha certa é: Set<String> visitantes = new HashSet<>();

@@ -1,0 +1,5 @@
+O método soma 10 à cópia dele, e essa cópia some quando ele termina.
+~
+Faça o método devolver o valor (o tipo deixa de ser void) e guarde o resultado em pontos.
+~
+No método: int somarDez(int valor) com return valor; no fim. No main: pontos = somarDez(pontos);

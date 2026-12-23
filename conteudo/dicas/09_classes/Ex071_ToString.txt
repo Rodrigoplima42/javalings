@@ -1,0 +1,5 @@
+Você precisa dizer como um Ponto vira texto.
+~
+Crie em Ponto o método public String toString(), que devolve o texto no formato (3, 4).
+~
+O return é: return "(" + x + ", " + y + ")";
