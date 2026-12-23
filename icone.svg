@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="javalings">
+  <title>javalings</title>
+  <circle cx="120" cy="120" r="112" fill="#F59331"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#C9691A" stroke-width="6"/>
+  <!-- orelhas -->
+  <path d="M84 62 C62 58 48 40 48 24 C66 24 88 34 98 50 Z" fill="#5E3820"/><path d="M80 54 C68 50 59 41 57 32 C67 34 79 41 86 49 Z" fill="#E9A48C"/>
+  <path d="M156 62 C178 58 192 40 192 24 C174 24 152 34 142 50 Z" fill="#5E3820"/><path d="M160 54 C172 50 181 41 183 32 C173 34 161 41 154 49 Z" fill="#E9A48C"/>
+  <!-- cabeça -->
+  <path d="M120 34 C156 34 176 60 176 96 C176 134 160 170 120 170 C80 170 64 134 64 96 C64 60 84 34 120 34 Z" fill="#87532F"/>
+  <!-- listras de filhote -->
+  <g fill="none" stroke="#F0CB98" stroke-width="7" stroke-linecap="round">
+    <path d="M120 38 V66"/><path d="M103 42 C99 50 98 56 98 63"/><path d="M137 42 C141 50 142 56 142 63"/>
+  </g>
+  <!-- presas e focinho -->
+  <ellipse cx="120" cy="112" rx="28" ry="20" fill="#E9A48C" stroke="#C97F68" stroke-width="2.5"/>
+  <path d="M94 126 C89 121 87 113 90 104 C94 111 99 116 105 119 Z" fill="#FFFFFF" stroke="#D9C9B4" stroke-width="1.5" stroke-linejoin="round"/><path d="M146 126 C151 121 153 113 150 104 C146 111 141 116 135 119 Z" fill="#FFFFFF" stroke="#D9C9B4" stroke-width="1.5" stroke-linejoin="round"/>
+  <ellipse cx="110" cy="109" rx="5" ry="7.5" fill="#6B3426"/><ellipse cx="130" cy="109" rx="5" ry="7.5" fill="#6B3426"/>
+  <ellipse cx="90" cy="82" rx="9" ry="11" fill="#2B1B12"/><circle cx="93" cy="78" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="150" cy="82" rx="9" ry="11" fill="#2B1B12"/><circle cx="153" cy="78" r="3.4" fill="#FFFFFF"/>
+  <!-- terminal -->
+  <rect x="36" y="138" width="168" height="80" rx="12" fill="#1C2733" stroke="#46586B" stroke-width="3"/>
+  <circle cx="52" cy="151" r="3.6" fill="#FF6B5E"/><circle cx="64" cy="151" r="3.6" fill="#FFC043"/><circle cx="76" cy="151" r="3.6" fill="#3DD68C"/>
+  <path d="M54 169 l10 10 M64 169 l-10 10" stroke="#FF6B5E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 174 H128" stroke="#5B6B7C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 197 l6 6 l10 -12" fill="none" stroke="#3DD68C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 197 H160" stroke="#3DD68C" stroke-width="6" stroke-linecap="round"/>
+  <!-- cascos -->
+  <g fill="#4A2C1A" stroke="#33200F" stroke-width="2"><path d="M87 134 h22 l3 14 h-11 l-3 -7 l-3 7 h-11 Z"/><path d="M131 134 h22 l3 14 h-11 l-3 -7 l-3 7 h-11 Z"/></g>
+  <!-- café -->
+  <path d="M200 114 h7 a8 8 0 0 1 0 16 h-7" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M168 106 h34 v22 a9 9 0 0 1 -9 9 h-16 a9 9 0 0 1 -9 -9 Z" fill="#FFFFFF"/><ellipse cx="185" cy="107" rx="17" ry="4.5" fill="#5A3018" stroke="#FFFFFF" stroke-width="2.5"/>
+  <path d="M179 97 q-5 -6 0 -12 q5 -6 0 -12 M192 97 q-5 -6 0 -12 q5 -6 0 -12" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
