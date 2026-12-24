@@ -1,0 +1,28 @@
+O tipo da variável e o tipo do objeto
+
+O tipo da variável decide o que você pode chamar. O tipo do objeto que está
+nela decide qual versão roda. O primeiro é conferido ao compilar, e o
+segundo, só quando o programa chega ali.
+
+    class Pagamento {
+        int taxa() {
+            return 0;
+        }
+    }
+
+    class Cartao extends Pagamento {
+        @Override
+        int taxa() {
+            return 3;
+        }
+    }
+
+    Pagamento p = new Cartao();
+    p.taxa()   // 3
+
+Com isso, um código escrito para o tipo geral funciona com todos os casos
+particulares, inclusive os que ainda nem foram criados. É o que evita uma
+fila de if perguntando o tipo de cada um.
+
+Onde se erra: pedir no parâmetro um tipo mais específico do que o
+necessário. Se o método só usa o que é de todos, peça o tipo de todos.

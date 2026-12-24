@@ -1,0 +1,21 @@
+Parâmetros e argumentos
+
+Parâmetro é a variável que está na definição do método, e argumento é o
+valor que vai na chamada. O primeiro argumento vai para o primeiro
+parâmetro, e assim por diante.
+
+    double media(double a, double b) {
+        return (a + b) / 2;
+    }
+
+    media(6, 9)     // 7.5
+    media("6", 9)   // não compila
+
+Com o tipo de cada um escrito, o compilador confere todas as chamadas do
+programa. Um valor do tipo errado, faltando ou sobrando, nem chega a rodar.
+
+Cada parâmetro precisa do próprio tipo, mesmo quando são iguais: double a,
+double b.
+
+Os parâmetros nascem na chamada e somem no fim dela. É isso que permite usar
+o mesmo método com valores diferentes.

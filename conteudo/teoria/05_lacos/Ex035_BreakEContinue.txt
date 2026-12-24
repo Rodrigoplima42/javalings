@@ -1,0 +1,25 @@
+Sair do laço ou só da volta
+
+O break abandona o laço, e o programa segue pela linha depois dele. O
+continue abandona só a volta atual. Nos dois casos, o que faltava do bloco
+não roda.
+
+O break é típico das buscas. Achou, não precisa continuar:
+
+    int achado = 0;
+    for (int i = 10; i < 20; i++) {
+        if (i % 7 == 0) {
+            achado = i;
+            break;
+        }
+    }
+    achado   // 14
+
+O continue serve para descartar logo o que não interessa, sem colocar o
+resto do bloco dentro de um if.
+
+Com laços aninhados, os dois valem só para o laço mais próximo.
+
+Onde se erra: em um while, o continue pode pular também a linha que faz o
+contador andar, e o laço nunca acaba. No for isso não acontece, porque o
+passo roda sempre.

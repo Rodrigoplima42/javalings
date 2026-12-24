@@ -1,0 +1,18 @@
+O tipo vem primeiro
+
+Java é uma linguagem de tipos estáticos: cada variável tem um tipo, dito na
+criação, que nunca muda. Parece burocracia, mas é o que permite ao
+compilador achar enganos antes de o programa rodar.
+
+    int ano = 2026;
+    String mes = "maio";
+    mes + " de " + ano   // "maio de 2026"
+    int dia = "dez";     // não compila
+
+A declaração tem três partes: o tipo, o nome e, depois do =, o valor. O =
+não é uma igualdade da matemática, e sim uma ordem: guarde este valor neste
+nome.
+
+Onde se erra: String começa com maiúscula, e int, não. É que String é uma
+classe, e int é um dos oito tipos primitivos, os valores mais simples da
+linguagem.

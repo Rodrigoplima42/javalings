@@ -1,0 +1,25 @@
+O compilador conta os casos
+
+A lista de um enum é fechada, e o compilador a conhece. Em um switch que
+devolve valor, ele verifica se há uma resposta para cada item, e recusa o
+programa se faltar uma.
+
+    enum Nivel {
+        BAIXO, ALTO
+    }
+
+    int pontos(Nivel nivel) {
+        return switch (nivel) {
+            case BAIXO -> 1;
+            case ALTO -> 3;
+        };
+    }
+
+    pontos(Nivel.ALTO)   // 3
+
+O ganho aparece no futuro. Se alguém incluir MEDIO na lista, todos os
+lugares que precisam tratá-lo param de compilar, um por um, e nada fica
+esquecido.
+
+Onde se erra: colocar um default para calar o erro. Ele engole também os
+valores novos, e a ajuda se perde. Com enum, prefira listar todos.

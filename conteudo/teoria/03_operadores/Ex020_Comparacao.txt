@@ -1,0 +1,19 @@
+Comparar produz um valor
+
+Uma comparação é uma conta como outra qualquer, só que o resultado é true ou
+false. Ele pode ser guardado em um boolean, devolvido por um método ou usado
+direto em um if.
+
+    int x = 3;
+    x >= 3                   // true
+    1 < x && x < 5           // true
+    boolean b = 1 < x < 5;   // não compila
+
+Para saber se um valor está entre dois limites, são duas comparações. A
+forma da matemática não serve aqui: 1 < x daria um boolean, e não se
+pergunta se true é menor que 5.
+
+Onde se erra: na divisa. "A partir de 18" inclui o 18, e "mais de 18" não.
+Teste sempre o valor exato do limite. Outro engano é inverter os dois
+caracteres de um operador: um = seguido de ! é lido como "guarde o contrário
+de".

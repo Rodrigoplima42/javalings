@@ -1,0 +1,17 @@
+Inteiros e decimais
+
+int e double são guardados de formas diferentes. Um int é exato. Um double
+guarda números com vírgula em base 2, e nem todos cabem: 0.1 em binário não
+acaba nunca, como 1/3 em decimais. Sobra um erro minúsculo.
+
+    0.1 + 0.2   // 0.30000000000000004
+    double altura = 2;
+    altura      // 2.0
+
+Um inteiro entra em um double sem problema, porque nada se perde. O
+contrário o compilador recusa, com a mensagem possible lossy conversion, ou
+seja, "talvez se perca algo".
+
+Onde se erra: comparar doubles com ==. Prefira conferir se a diferença entre
+eles é bem pequena. Para dinheiro, o costume é fazer as contas em centavos,
+com inteiros, ou usar BigDecimal.

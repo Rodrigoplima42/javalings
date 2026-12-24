@@ -1,0 +1,25 @@
+O molde e o que sai dele
+
+A classe descreve como são os objetos: que dados têm e o que fazem. O new
+cria um de verdade, reserva a memória dele e devolve o endereço, que fica na
+variável.
+
+    class Gato {
+        String cor;
+    }
+
+    Gato a = new Gato();
+    Gato b = new Gato();
+    a.cor = "preto";
+    b.cor   // null
+
+São dois gatos, cada um com a própria cor. Pintar um não muda o outro.
+
+Declarar a variável não cria objeto nenhum. Ela é só um lugar para guardar o
+endereço de um, e ainda está vazia.
+
+Você já usa objetos: uma String é um, e a classe dela veio pronta com o
+Java.
+
+O costume é dar às classes nomes no singular e com maiúscula, porque cada
+objeto é um só.

@@ -1,0 +1,20 @@
+Conversões que perdem e que não perdem
+
+Ir de um tipo menor para um maior, como de int para long ou double, é
+automático, porque nada se perde. No sentido contrário, o Java exige que
+você assuma a perda, escrevendo o tipo entre parênteses. Isso se chama cast.
+
+    (int) -2.7        // -2
+    Math.round(2.7)   // 3
+
+O cast só corta as casas. Para arredondar para o mais próximo, use
+Math.round.
+
+Onde se erra: o cast vale só para o que vem logo depois dele, e antes das
+contas. Se é o resultado que você quer converter, use parênteses:
+
+    (int) 2.7 * 2     // 4
+    (int) (2.7 * 2)   // 5
+
+Outro cuidado: converter um long grande demais para int não dá erro. O
+número sai cortado, sem relação com o original.

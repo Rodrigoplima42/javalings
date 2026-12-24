@@ -1,0 +1,18 @@
+Precedência
+
+Precedência é a ordem em que os operadores são aplicados. Do primeiro ao
+último: o ! e os sinais, depois * / e %, depois + e -, depois as
+comparações, depois &&, depois || e, por fim, o = que guarda o resultado.
+
+    2 + 3 * 4     // 14
+    (2 + 3) * 4   // 20
+    20 / 2 / 5    // 2
+
+Entre operadores do mesmo nível, vai da esquerda para a direita: no último
+exemplo, 20 / 2 dá 10, e 10 / 5 dá 2.
+
+Os espaços não mudam nada. 2+3 * 4 parece somar primeiro, mas continua dando
+14.
+
+Onde se erra: confiar na memória em uma conta longa. Parênteses a mais não
+custam nada e mostram a intenção para quem lê.

@@ -1,0 +1,22 @@
+Primeiro faz, depois pergunta
+
+O do while é para quando a pergunta só faz sentido depois da primeira vez:
+pedir uma senha, mostrar um menu, tentar uma conexão. Ainda não há resposta
+para testar antes disso.
+
+Quantos algarismos tem um número? O zero também tem um, e por isso é preciso
+contar ao menos uma vez:
+
+    int n = 0;
+    int algarismos = 0;
+    do {
+        algarismos++;
+        n /= 10;
+    } while (n > 0);
+    algarismos   // 1
+
+Com um while comum, o resultado para o zero seria 0.
+
+Onde se erra: há um ponto e vírgula no fim, depois dos parênteses, e ele é
+obrigatório. E uma variável criada dentro do bloco não existe mais na
+condição, que fica fora das chaves.

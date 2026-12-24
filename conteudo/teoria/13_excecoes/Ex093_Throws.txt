@@ -1,0 +1,22 @@
+Avisar no contrato
+
+Há dois grupos de exceções. As não verificadas, que descendem de
+RuntimeException, em geral são enganos de programação, como uma posição que
+não existe. As verificadas são problemas de fora, que podem acontecer com o
+programa certo: um arquivo que sumiu, a rede que caiu.
+
+Para essas, o Java exige uma decisão de cada método no caminho: tratar com
+catch, ou declarar que a falha pode sair dali. Ler um arquivo é o caso
+clássico:
+
+    String primeiraLinha(Path arquivo) throws IOException {
+        return Files.readAllLines(arquivo).getFirst();
+    }
+
+Quem chamar esse método terá a mesma escolha a fazer.
+
+Os nomes confundem: throw lança uma exceção, e throws avisa, na assinatura,
+que ela pode ser lançada.
+
+Onde se erra: a mensagem unreported exception não diz que algo falhou. Ela
+só pede que a decisão seja escrita.

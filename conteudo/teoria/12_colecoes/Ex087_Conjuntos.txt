@@ -1,0 +1,20 @@
+Só importa quem está
+
+Um conjunto responde rápido à pergunta "este valor já está aqui?", mesmo com
+milhões de itens. O add aproveita e conta se o valor era novo:
+
+    Set<String> cores = new HashSet<>();
+    cores.add("azul")   // true
+    cores.add("azul")   // false
+    cores.size()        // 1
+
+O HashSet não guarda a ordem de chegada, e por isso não há como pedir "o
+primeiro". Se a ordem importa, há o LinkedHashSet, que a mantém, e o
+TreeSet, que deixa tudo ordenado.
+
+Transformar uma lista em conjunto é o jeito mais curto de tirar repetições:
+new HashSet<>(lista).
+
+Onde se erra: para saber se dois objetos são iguais, ele usa equals e
+hashCode. Textos, números, enums e records já vêm prontos. Uma classe comum,
+não: dois objetos com os mesmos dados entram os dois.

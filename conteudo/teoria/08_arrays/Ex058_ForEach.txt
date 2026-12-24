@@ -1,0 +1,21 @@
+Só os valores
+
+O for each entrega um item por vez, do primeiro ao último, sem contador e
+sem risco de passar do fim. Leia os dois pontos como "em": para cada nome em
+nomes.
+
+A variável recebe uma cópia do item. Atribuir a ela não muda o array:
+
+    int[] precos = {1, 2};
+    for (int p : precos) {
+        p = p * 10;
+    }
+    precos[0]   // 1
+
+Para trocar os valores, use o for com posições. Ele também é o caminho para
+andar de trás para a frente ou percorrer dois arrays juntos.
+
+Fora esses casos, prefira o for each: é mais curto e diz melhor a intenção.
+
+O costume é usar o singular para o item e o plural para a coleção. Funciona
+com arrays, listas e conjuntos, mas não direto com uma String.

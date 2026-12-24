@@ -1,0 +1,29 @@
+Uma classe incompleta de propósito
+
+Uma classe abstrata serve só de base. Ela pode ter métodos prontos e outros
+em branco, e os prontos podem chamar os que estão em branco, confiando que a
+filha vai preenchê-los:
+
+    abstract class Bebida {
+        abstract String nome();
+
+        String pedir() {
+            return "Um " + nome() + ", por favor";
+        }
+    }
+
+    class Cha extends Bebida {
+        @Override
+        String nome() {
+            return "chá";
+        }
+    }
+
+    new Cha().pedir()          // "Um chá, por favor"
+    Bebida b = new Bebida();   // não compila
+
+Não dá para criar um objeto dela, porque ele teria um método sem código. Mas
+a variável pode ser desse tipo, guardando qualquer filha.
+
+A mensagem para uma filha que deixou algo em branco é is not abstract and
+does not override abstract method, seguida do nome do que falta.

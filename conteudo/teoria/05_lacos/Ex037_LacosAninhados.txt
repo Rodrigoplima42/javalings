@@ -1,0 +1,24 @@
+Voltas dentro de voltas
+
+O laço de dentro começa e termina por completo a cada volta do de fora. Se o
+de fora dá 3 voltas e o de dentro dá 4, o que está no meio roda 12 vezes.
+
+O de dentro pode usar a variável do de fora, e aí a quantidade de voltas
+muda de uma linha para a outra. Aqui, cada número só faz par com os maiores
+que ele:
+
+    for (int a = 1; a <= 3; a++) {
+        for (int b = a + 1; b <= 3; b++) {
+            IO.println(a + " e " + b);
+        }
+    }
+
+    // 1 e 2
+    // 1 e 3
+    // 2 e 3
+
+O que fica depois do laço de dentro, mas ainda nas chaves do de fora, roda
+uma vez por linha.
+
+Onde se erra: usar i no lugar de j, ou o contrário. Nomes que dizem o que
+são, como linha e coluna, evitam isso.

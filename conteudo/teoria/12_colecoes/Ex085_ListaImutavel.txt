@@ -1,0 +1,19 @@
+Listas prontas e fixas
+
+List.of é ótimo para valores que já se conhecem e não vão mudar: os dias da
+semana, as opções de um menu. Quem recebe uma lista assim sabe que ninguém
+vai mexer nela.
+
+    List<Integer> fixa = List.of(1, 2);
+    fixa.get(0)   // 1
+    fixa.add(3)   // UnsupportedOperationException
+
+O compilador não avisa, porque para ele as duas são List, e toda List tem um
+add. Só ao rodar é que esta diz que não faz isso.
+
+Ao criar um ArrayList a partir de outra lista, os itens são copiados para a
+nova, e as duas seguem independentes.
+
+Onde se erra: não é só o List.of. O toList das streams também devolve uma
+lista que não muda. E nenhum valor pode ser null no List.of: isso lança uma
+exceção.

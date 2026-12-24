@@ -1,0 +1,20 @@
+Ordenar no lugar
+
+Alguns métodos alteram o objeto, outros devolvem um novo. O tipo de retorno
+conta qual é qual: void quer dizer que o efeito está no próprio objeto, e
+não há o que guardar.
+
+As listas também têm o próprio sort, que recebe o critério:
+
+    var nomes = new ArrayList<>(List.of("bia", "Caio", "ana"));
+    nomes.sort(String.CASE_INSENSITIVE_ORDER);
+    nomes   // [ana, bia, Caio]
+
+Sem esse critério, "Caio" viria primeiro, porque as letras maiúsculas têm
+códigos menores que as minúsculas.
+
+Se a ordem original ainda é necessária, faça uma cópia e ordene a cópia.
+
+Onde se erra: a lista precisa poder mudar. Uma criada com List.of lança uma
+exceção. E, para objetos de uma classe sua, o Java não sabe qual vem antes:
+é preciso dizer o critério.

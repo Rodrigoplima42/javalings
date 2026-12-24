@@ -1,0 +1,16 @@
+Instruções
+
+Um programa é uma lista de instruções, executadas de cima para baixo, a
+partir do main. Em Java, quem separa uma da outra é o ponto e vírgula, e não
+o fim da linha. Por isso, uma instrução longa pode ocupar várias linhas:
+
+    IO.println("Uma instrução só, "
+            + "em duas linhas");
+
+Antes de rodar, o Java passa pelo compilador, que lê o arquivo inteiro e
+confere se tudo faz sentido. Se algo estiver errado, nada roda, nem o que
+está certo.
+
+Onde se erra: a mensagem ';' expected aponta o fim da instrução que ficou
+sem o sinal, e às vezes você só o percebe olhando a linha de cima. As chaves
+{ } não levam ponto e vírgula depois.

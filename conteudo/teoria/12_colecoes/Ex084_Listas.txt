@@ -1,0 +1,21 @@
+A lista e o que ela guarda
+
+List diz o que uma lista sabe fazer, e ArrayList é uma das formas de
+fazê-lo. O costume é declarar a variável com o tipo geral e criar o objeto
+com o específico.
+
+    List<String> fila = new ArrayList<>();
+    fila.add("Ana");
+    fila.add(0, "Zé");
+    fila                   // [Zé, Ana]
+    fila.contains("Ana")   // true
+
+O tipo entre < > faz o compilador recusar qualquer outra coisa no add, e
+garante o tipo do que sai no get.
+
+Os tipos primitivos não são objetos, e por isso cada um tem uma versão que
+é. A conversão entre os dois é automática.
+
+Onde se erra: comparar dois Integer com ==. São objetos, e o resultado
+engana com números maiores. Use equals. E remove(1), em uma lista de
+números, tira o da posição 1, e não o número 1.

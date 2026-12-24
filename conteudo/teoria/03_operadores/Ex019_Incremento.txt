@@ -1,0 +1,20 @@
+O valor da expressão e o efeito dela
+
+x++ faz duas coisas: devolve um valor e muda a variável. A posição do sinal
+só decide qual valor é devolvido, o de antes ou o de depois. A variável
+termina igual nos dois casos.
+
+    int n = 5;
+    IO.println(n++);   // 5
+    IO.println(n);     // 6
+    IO.println(++n);   // 7
+
+Sozinhos em uma linha, n++ e ++n dão no mesmo. O costume é usá-los assim,
+para ninguém precisar pensar na ordem.
+
+Uma conta solta, sem guardar o resultado, não faz nada, e o Java nem a
+aceita como instrução: not a statement. Quem muda a variável é sempre um =,
+um += e parecidos, ou o ++ e o --.
+
+Onde se erra: x = x++ não muda x. O valor antigo é guardado de volta por
+cima do novo.

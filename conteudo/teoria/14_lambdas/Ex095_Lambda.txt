@@ -1,0 +1,20 @@
+Uma função como valor
+
+Em Java, todo valor tem um tipo, inclusive uma lambda. O tipo dela é uma
+interface com um único método, e a lambda é o código desse método. Por isso
+ela é chamada com um nome: apply, no caso da Function.
+
+    BiFunction<Integer, Integer, Integer> soma = (a, b) -> a + b;
+    soma.apply(2, 3)   // 5
+
+    Predicate<String> curta = palavra -> palavra.length() < 5;
+    curta.test("sol")   // true
+
+Function transforma, Predicate responde sim ou não, Consumer só recebe, e
+Supplier só devolve.
+
+Os tipos dos parâmetros são descobertos sozinhos. Com uma expressão só, o
+valor dela é devolvido. Com chaves, é um bloco comum, que precisa de return.
+
+Onde se erra: a seta de outras linguagens. A de JavaScript e C# é =>, e a de
+Java é formada com um hífen.

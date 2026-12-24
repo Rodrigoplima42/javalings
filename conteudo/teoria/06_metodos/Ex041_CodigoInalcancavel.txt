@@ -1,0 +1,25 @@
+O return é uma saída
+
+O return entrega o valor e encerra o método no mesmo instante. O que vem
+depois, naquele caminho, jamais rodaria. O compilador percebe e recusa, com
+unreachable statement, porque código assim é quase sempre um engano.
+
+Usado de propósito, isso simplifica. Os casos especiais saem primeiro, e o
+resto do método fica sem else e sem recuo:
+
+    String acesso(int idade) {
+        if (idade < 0) {
+            return "idade inválida";
+        }
+        if (idade < 18) {
+            return "menor";
+        }
+        return "maior";
+    }
+
+    acesso(-1)   // "idade inválida"
+
+Quem chega à última linha passou por todos os filtros.
+
+O mesmo erro aparece com uma instrução logo depois de um break ou de um
+continue, no mesmo bloco.

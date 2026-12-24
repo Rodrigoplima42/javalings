@@ -1,0 +1,20 @@
+Valores e endereços
+
+Os tipos primitivos, como int e double, ficam na própria variável. Arrays e
+objetos ficam em outro lugar da memória, e a variável guarda só o endereço.
+O = copia o que está na variável: no primeiro caso, o valor, e no segundo, o
+endereço.
+
+O == também compara o que está na variável. Por isso, dois arrays com os
+mesmos itens são diferentes para ele:
+
+    int[] a = {1, 2};
+    int[] b = {1, 2};
+    a == b                // false
+    Arrays.equals(a, b)   // true
+
+Compartilhar é útil quando se quer que um método altere o array de quem
+chamou. É um problema quando ninguém esperava a mudança.
+
+Onde se erra: a cópia é rasa. Em um array de arrays, o de fora é novo, mas
+as linhas continuam compartilhadas.

@@ -1,0 +1,26 @@
+O que cada objeto guarda
+
+Os atributos formam o estado do objeto. A classe diz quais existem e de que
+tipo são, e cada objeto tem os seus próprios valores.
+
+Diferente das variáveis locais, eles já nascem preenchidos com um valor
+padrão:
+
+    class Item {
+        int quantidade;
+        String nome;
+        boolean vendido;
+    }
+
+    new Item().quantidade   // 0
+    new Item().nome         // null
+    new Item().vendido      // false
+
+Também dá para escolher outro valor inicial na declaração, como em int
+quantidade = 1.
+
+O compilador conhece a classe, e por isso só aceita depois do ponto o que
+ela declarou. A mensagem é cannot find symbol.
+
+Onde se erra: um nome digitado diferente, inclusive nas maiúsculas, é outro
+nome. E confiar no valor padrão de um texto: é null, e não um texto vazio.

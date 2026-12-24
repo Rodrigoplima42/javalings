@@ -1,0 +1,21 @@
+O compilador segue os caminhos
+
+Em algumas linguagens, uma variável sem valor contém lixo, ou zero. O Java
+prefere proibir: ele analisa todos os caminhos possíveis até a leitura e só
+aceita se a variável recebeu um valor em todos eles.
+
+    boolean chove = true;
+    String aviso;
+    if (chove) {
+        aviso = "leve o guarda-chuva";
+    } else {
+        aviso = "aproveite o sol";
+    }
+    aviso   // "leve o guarda-chuva"
+
+Aqui a declaração sem valor é válida, porque os dois lados do if preenchem a
+variável. Se um deles não preenchesse, a mensagem seria: might not have been
+initialized.
+
+O costume é declarar a variável já com o valor, no lugar em que ela é usada
+pela primeira vez.

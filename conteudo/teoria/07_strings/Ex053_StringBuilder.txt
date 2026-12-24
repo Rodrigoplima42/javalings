@@ -1,0 +1,20 @@
+Montar aos poucos
+
+Como uma String não muda, cada += cria um texto novo e copia tudo o que já
+havia. Em um laço longo, isso é muito trabalho jogado fora. O StringBuilder
+é um texto que muda: ele acrescenta no mesmo lugar.
+
+    var texto = new StringBuilder("ab");
+    texto.append(1).append('c');
+    texto.length()     // 4
+    texto.toString()   // "ab1c"
+
+O append aceita qualquer tipo e devolve o próprio StringBuilder, e por isso
+dá para emendar chamadas.
+
+Para juntar dois ou três pedaços, o + comum está ótimo. O StringBuilder vale
+a pena dentro de laços.
+
+Onde se erra: ele não é uma String. Onde se espera uma, é preciso pedir a
+versão final. E dois StringBuilder com o mesmo conteúdo não são iguais para
+o equals: compare os textos.

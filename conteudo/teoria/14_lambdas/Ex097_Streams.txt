@@ -1,0 +1,23 @@
+Uma linha de montagem
+
+Uma stream descreve o que deve acontecer com cada item, e não como percorrer
+a coleção. Os passos do meio só montam a linha, e nada roda até aparecer um
+passo final, que pede o resultado.
+
+    List<String> nomes = List.of("Ana", "Beatriz", "Caio");
+    nomes.stream()
+            .map(n -> n.length())
+            .filter(tamanho -> tamanho > 3)
+            .toList()   // [7, 4]
+
+A ordem dos passos importa: aqui, o filtro já recebe os tamanhos, e não os
+nomes.
+
+A coleção original não muda. O resultado é sempre algo novo.
+
+Há outros finais além de toList: count conta, findFirst pega o primeiro,
+forEach faz algo com cada um.
+
+Onde se erra: esquecer o passo final, e nada acontece. Ou guardar a stream
+em uma variável e usá-la duas vezes: ela é consumida na primeira, e a
+segunda lança uma exceção.

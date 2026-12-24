@@ -1,0 +1,18 @@
+O tamanho não é uma posição
+
+A posição diz a distância até o começo: o primeiro item está a zero passos.
+Em um array de 3 itens, as posições são 0, 1 e 2, e o 3 já está fora.
+
+    int[] valores = {10, 20};
+    valores.length    // 2
+    valores[1]        // 20
+    valores[2]        // ArrayIndexOutOfBoundsException
+
+O compilador não percebe esse engano, porque em geral a posição só é
+conhecida quando o programa roda. O Java confere cada acesso e prefere parar
+a devolver um valor errado. Em C, a mesma leitura traria lixo da memória.
+
+A mensagem é bem direta: Index 2 out of bounds for length 2.
+
+Onde se erra: em um array, length não tem parênteses. Em uma String, tem:
+length().

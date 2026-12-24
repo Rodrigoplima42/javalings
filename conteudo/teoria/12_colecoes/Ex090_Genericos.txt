@@ -1,0 +1,22 @@
+Um tipo que fica em aberto
+
+Sem genéricos, uma caixa para qualquer coisa guardaria um Object, e quem a
+abrisse precisaria converter e torcer para acertar. Com eles, o tipo é
+escolhido no uso, e o compilador cuida do resto: em uma Caixa<String> só
+entra e só sai String.
+
+A letra é um parâmetro, só que de tipo. Ela precisa ser apresentada antes de
+ser usada. Em um método, isso é feito antes do tipo de retorno:
+
+    <T> T ultimo(List<T> itens) {
+        return itens.getLast();
+    }
+
+    ultimo(List.of(1, 2, 3))    // 3
+    ultimo(List.of("a", "b"))   // "b"
+
+O nome é livre, mas o costume é uma letra maiúscula: T de tipo, E de
+elemento, K e V de chave e valor.
+
+Onde se erra: usar a letra sem declará-la. O compilador procura uma classe
+com esse nome e diz cannot find symbol.

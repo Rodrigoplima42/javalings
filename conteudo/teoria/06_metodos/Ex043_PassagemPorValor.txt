@@ -1,0 +1,22 @@
+O que é copiado
+
+Em Java, um argumento é sempre copiado para o parâmetro. São duas variáveis,
+em lugares diferentes. Mudar uma não alcança a outra.
+
+Com arrays e objetos, há um detalhe: a variável não contém o objeto, e sim o
+endereço dele. É o endereço que é copiado, e os dois passam a apontar para o
+mesmo lugar. Assim, o método consegue mexer no conteúdo:
+
+    void zerarPrimeiro(int[] valores) {
+        valores[0] = 0;
+    }
+
+    int[] notas = {7, 8};
+    zerarPrimeiro(notas);
+    notas[0]   // 0
+
+Mas se o método colocar outro array no parâmetro, só a cópia do endereço
+muda, e quem chamou continua com o seu.
+
+Onde se erra: chamar um método que devolve o valor novo e não guardar o
+resultado. A variável original segue como estava.

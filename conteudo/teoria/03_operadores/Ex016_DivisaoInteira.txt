@@ -1,0 +1,18 @@
+Quem decide o tipo da conta
+
+O tipo do resultado vem dos dois números da conta, e não de onde ele será
+guardado. Com dois inteiros, o Java faz a divisão inteira e só depois
+converte para a variável, quando as casas já se perderam.
+
+    9 / 4              // 2
+    (double) 9 / 4     // 2.25
+    (double) (9 / 4)   // 2.0
+
+Basta um lado ser double para o outro ser convertido antes da conta. No
+último exemplo, a conversão chegou tarde.
+
+A divisão inteira é útil: ela diz quantas vezes um número cabe inteiro no
+outro, como as horas cheias em um total de minutos.
+
+Onde se erra: a divisão inteira por zero lança uma exceção,
+ArithmeticException. Já com double não há erro, e o resultado é Infinity.

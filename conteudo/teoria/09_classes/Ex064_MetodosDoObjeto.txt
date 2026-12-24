@@ -1,0 +1,27 @@
+Dados e ações juntos
+
+Um método de objeto enxerga os atributos sem precisar recebê-los como
+parâmetros. De qual objeto? Daquele que está antes do ponto, na chamada.
+
+    class Lampada {
+        boolean acesa;
+
+        void alternar() {
+            acesa = !acesa;
+        }
+    }
+
+    Lampada quarto = new Lampada();
+    Lampada sala = new Lampada();
+    quarto.alternar();
+    quarto.acesa   // true
+    sala.acesa     // false
+
+O código está escrito uma vez, e serve a todas as lâmpadas. Cada chamada
+trabalha com os dados de uma.
+
+O objeto lembra do que aconteceu entre uma chamada e outra. É a diferença em
+relação a uma variável local, que some quando o método acaba.
+
+Onde se erra: declarar o atributo de novo dentro do método, com o tipo na
+frente. Isso cria uma variável local de mesmo nome, e é ela que muda.

@@ -1,0 +1,23 @@
+O recuo que é seu e o que é do texto
+
+Um bloco de texto precisa conviver com o recuo do código em volta. O Java
+resolve assim: acha a linha menos recuada, contando a das aspas finais, e
+tira aquela quantidade de espaços de todas. O que passar disso fica no
+texto.
+
+    String poema = """
+        Um
+          Dois
+        """;
+    poema   // "Um\n  Dois\n"
+
+O "Dois" ficou com dois espaços, porque estava mais para dentro que os
+outros.
+
+A posição das aspas finais também decide se há quebra de linha no fim.
+Sozinhas na última linha, como aqui, há. Coladas na última palavra, não.
+
+Dentro do bloco, aspas comuns não precisam de barra.
+
+Onde se erra: escrever algo depois das três aspas que abrem. O texto só pode
+começar na linha de baixo.

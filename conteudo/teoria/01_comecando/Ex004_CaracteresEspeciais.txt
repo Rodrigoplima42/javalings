@@ -1,0 +1,16 @@
+Códigos dentro do texto
+
+Ao ler um texto, o compilador vai até a próxima aspa e considera que ele
+acabou ali. Para colocar no texto algo que atrapalharia a leitura, existe a
+barra invertida: ela e o caractere seguinte formam um código, que vale por
+um caractere só.
+
+    "a\tb".length()   // 3
+    "\\".length()     // 1
+
+Os mais usados são \n (nova linha), \t (tabulação), \" (aspas) e \\ (uma
+barra).
+
+Onde se erra: uma barra seguida de uma letra que não forma código, como \j,
+é erro de compilação, e isso ajuda. O perigo é quando ela forma um código
+sem querer: em "C:\nova", o \n vira uma quebra de linha, e ninguém avisa.

@@ -1,0 +1,21 @@
+Pensar em recursão
+
+Um método recursivo resolve um problema pedindo a si mesmo a resposta de um
+problema menor. São sempre duas partes: o caso base, que tem resposta
+direta, e o passo, que se aproxima dele.
+
+    int algarismos(int n) {
+        if (n < 10) {
+            return 1;
+        }
+        return 1 + algarismos(n / 10);
+    }
+
+    algarismos(4096)   // 4
+
+Cada chamada fica parada, esperando a seguinte responder. Quando o caso base
+responde, as contas se completam de trás para a frente.
+
+Essas chamadas em espera ocupam uma área de memória chamada pilha, que tem
+limite. Se ela enche, o erro é StackOverflowError, que quase sempre quer
+dizer que falta o caso base, ou que o passo não chega até ele.

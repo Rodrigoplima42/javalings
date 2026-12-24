@@ -1,0 +1,23 @@
+O tipo do que sai
+
+A primeira linha de um método é um contrato: o que ele devolve, como se
+chama e o que recebe. Quem chama só precisa dela para usá-lo, e o compilador
+confere os dois lados.
+
+    boolean maior(int a, int b) {
+        return a > b;
+    }
+
+    maior(3, 8)   // false
+
+A chamada é trocada pelo valor devolvido. Por isso ela pode entrar em uma
+conta, em um if ou em outra chamada.
+
+Mostrar na tela não é devolver. O que foi impresso não pode ser usado pelo
+resto do programa.
+
+Em um método void, dá para escrever return; sem valor, só para sair antes do
+fim.
+
+Onde se erra: chamar um método e ignorar o que ele devolve. É permitido, e
+nada avisa que o resultado foi perdido.

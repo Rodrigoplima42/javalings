@@ -1,0 +1,21 @@
+Dar nome a um bloco
+
+Um método junta instruções sob um nome. Criá-lo não roda nada: ele só roda
+quando é chamado, e a cada chamada roda inteiro. Depois, o programa volta
+para o ponto de onde saiu.
+
+    void separador() {
+        IO.println("-".repeat(10));
+    }
+
+    separador();   // ----------
+
+A vantagem é escrever uma vez e usar em vários lugares. Se algo mudar, muda
+em um lugar só, e o nome ainda explica o que o bloco faz. O costume é usar
+verbos, começando com minúscula: calcularTotal, mostrarMenu.
+
+A ordem no arquivo não importa: um método pode ser chamado antes da linha em
+que aparece.
+
+Onde se erra: criar o método dentro das chaves do main. Em Java, um método
+não pode ficar dentro de outro. Eles ficam lado a lado.

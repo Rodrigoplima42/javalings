@@ -1,0 +1,22 @@
+O candidato precisa ser do grupo
+
+A ideia é a de um campeão: alguém ocupa o posto, e cada um que chega o
+desafia. No fim, sobra o melhor.
+
+Se o primeiro campeão é um valor inventado, ele pode vencer todos sem fazer
+parte do grupo, e a resposta será um número que nem está no array. Começar
+por alguém do próprio grupo evita isso. Vale para qualquer critério, como o
+nome mais curto:
+
+    String[] nomes = {"Beatriz", "Ana", "Caio"};
+    String curto = nomes[0];
+    for (String nome : nomes) {
+        if (nome.length() < curto.length()) {
+            curto = nome;
+        }
+    }
+    curto   // "Ana"
+
+Onde se erra: um array vazio não tem primeiro item, e a leitura lança uma
+exceção. Decida o que o método deve fazer nesse caso. E teste sempre com
+negativos: é onde o zero inventado aparece.

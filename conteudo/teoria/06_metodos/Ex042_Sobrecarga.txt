@@ -1,0 +1,26 @@
+A assinatura de um método
+
+O Java distingue os métodos pela assinatura: o nome mais os tipos dos
+parâmetros, na ordem. Se a assinatura é diferente, são métodos diferentes,
+cada um com o próprio corpo.
+
+    String tipo(int x) {
+        return "inteiro";
+    }
+
+    String tipo(double x) {
+        return "decimal";
+    }
+
+    tipo(5)     // "inteiro"
+    tipo(5.0)   // "decimal"
+
+A escolha é feita ao compilar, pelos tipos dos argumentos. O
+System.out.println, por exemplo, aceita texto, número ou boolean porque há
+várias versões dele.
+
+Onde se erra: mudar só o tipo devolvido, ou só os nomes dos parâmetros. Isso
+não conta para a assinatura, e o compilador diz que o método já existe.
+
+Use a sobrecarga quando a ideia é a mesma. Se as versões fazem coisas
+distintas, dê nomes distintos.

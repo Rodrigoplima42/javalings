@@ -1,0 +1,21 @@
+Um dos dois, sempre
+
+Um if com else divide o caminho em dois, e exatamente um deles é seguido. O
+else não leva condição: ele é "todo o resto".
+
+    int graus = 12;
+    if (graus > 25) {
+        IO.println("Calor");
+    } else {
+        IO.println("Leve um casaco");
+    }
+
+    // Leve um casaco
+
+Em um método que devolve um valor, o compilador confere se todos os caminhos
+chegam a um return. Um if sozinho deixa um buraco: o que acontece quando a
+condição é falsa? A mensagem é missing return statement.
+
+Onde se erra: tentar resolver com um segundo if que testa o contrário. Para
+você está completo, mas o compilador não compara as duas condições, e
+continua vendo um caminho sem return.

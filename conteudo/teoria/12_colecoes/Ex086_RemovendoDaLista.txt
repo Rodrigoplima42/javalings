@@ -1,0 +1,19 @@
+Mexer enquanto se percorre
+
+O for each usa, por baixo, um ajudante que guarda em que ponto da lista
+está. Se a lista muda sem passar por ele, essa posição perde o sentido. O
+Java percebe na volta seguinte e lança ConcurrentModificationException.
+
+Separar as duas coisas resolve: um laço que só lê, e outra lista que recebe
+o resultado. A original ainda fica disponível.
+
+Quando a ideia é mesmo alterar a própria lista, existe um método que faz
+tudo com segurança. Ele recebe a condição do que deve sair, em uma forma que
+você verá no capítulo de lambdas:
+
+    var nomes = new ArrayList<>(List.of("Ana", "Beatriz", "Rui"));
+    nomes.removeIf(nome -> nome.length() > 3);
+    nomes   // [Ana, Rui]
+
+Onde se erra: às vezes a remoção passa sem exceção, por sorte da posição.
+Funcionar uma vez não prova que está certo.

@@ -1,0 +1,19 @@
+Onde uma variável existe
+
+Cada par de chaves cria um escopo. O que nasce dentro dele é visível dali
+para baixo, inclusive nos blocos de dentro, e desaparece na chave que fecha.
+
+    for (int i = 0; i < 2; i++) {
+        int dobro = i * 2;
+    }
+    IO.println(dobro);   // não compila
+
+Isso é bom: cada pedaço do programa cuida do que é seu, e um nome usado aqui
+não atrapalha outro ali. O costume é declarar cada variável no menor escopo
+que sirva.
+
+Se um valor calculado dentro de um bloco precisa ser usado depois dele, quem
+tem de nascer do lado de fora é a variável.
+
+Onde se erra: repetir o tipo na hora de preencher, dentro do bloco. Aí o
+Java entende que é outra variável, e recusa por já haver uma com esse nome.

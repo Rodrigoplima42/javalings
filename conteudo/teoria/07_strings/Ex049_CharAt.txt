@@ -1,0 +1,19 @@
+Por que contar a partir do zero
+
+A posição diz a distância até o começo. O primeiro caractere está a zero
+passos do início, e o segundo, a um. Em um texto de 5 letras, as posições
+vão de 0 a 4.
+
+    "mundo".length()    // 5
+    "mundo".charAt(1)   // 'u'
+    "mundo".charAt(5)   // StringIndexOutOfBoundsException
+
+O tamanho é sempre um a mais que a última posição. Pedir uma posição que não
+existe derruba o programa, e a mensagem diz qual foi pedida e o tamanho do
+texto.
+
+O charAt devolve um char, e não uma String. Por isso o resultado aparece com
+aspas simples, e pode ser comparado com ==.
+
+Onde se erra: um texto vazio não tem nenhuma posição, nem a zero. Se ele
+pode vir vazio, confira antes com isEmpty.

@@ -1,0 +1,35 @@
+Um contrato entre classes
+
+A interface diz o que um objeto sabe fazer, sem dizer como. Quem a
+implementa assume o compromisso, e quem recebe um objeto daquele tipo pode
+contar com o método.
+
+Uma classe só pode ter uma mãe, mas pode cumprir vários contratos:
+
+    interface Nadador {
+        String nadar();
+    }
+
+    interface Corredor {
+        String correr();
+    }
+
+    class Cao implements Nadador, Corredor {
+        public String nadar() {
+            return "splash";
+        }
+
+        public String correr() {
+            return "zum";
+        }
+    }
+
+    Corredor c = new Cao();
+    c.correr()   // "zum"
+
+Ter o método não basta: em Java, a classe precisa declarar que cumpre o
+contrato.
+
+Onde se erra: esquecer o public. Sem ele, o método é mais restrito do que o
+contrato prometeu, e a mensagem é attempting to assign weaker access
+privileges.

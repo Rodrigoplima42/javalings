@@ -1,0 +1,23 @@
+Um switch que devolve um valor
+
+Com setas, cada case leva só ao que está à direita dele, e o switch inteiro
+vira uma expressão, como uma conta. Por isso ele pode ser guardado ou
+devolvido, e termina com ponto e vírgula.
+
+    String tamanho = "M";
+    int preco = switch (tamanho) {
+        case "P" -> 10;
+        case "M", "G" -> 15;
+        default -> {
+            IO.println("tamanho estranho");
+            yield 0;
+        }
+    };
+    preco   // 15
+
+Quando um caso precisa de mais de uma linha, abre-se um bloco, e o yield diz
+qual é o valor.
+
+Uma expressão precisa ter resultado para qualquer entrada. Como há infinitos
+textos possíveis, o compilador exige um default e avisa: does not cover all
+possible input values.

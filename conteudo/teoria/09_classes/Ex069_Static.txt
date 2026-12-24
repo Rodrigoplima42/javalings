@@ -1,0 +1,24 @@
+Da classe ou do objeto
+
+O que é static pertence à classe, e existe mesmo que nenhum objeto tenha
+sido criado. Por isso se acessa pelo nome dela, e não por uma variável.
+
+    class Carro {
+        static int rodas = 4;
+        String cor;
+    }
+
+    Carro.rodas     // 4
+    Math.abs(-3)    // 3
+
+O segundo exemplo é um método static: ele não depende de nenhum objeto, só
+do que recebe.
+
+Um método static não tem um objeto atual, e portanto não enxerga os
+atributos comuns. A mensagem para isso é famosa: non-static variable cannot
+be referenced from a static context.
+
+Um uso muito comum é a constante, com static final, como Math.PI.
+
+Onde se erra: marcar tudo com static para calar o compilador. Se cada objeto
+deveria ter o seu valor, todos passam a dividir um só.

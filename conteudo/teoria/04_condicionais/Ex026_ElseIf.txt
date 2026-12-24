@@ -1,0 +1,26 @@
+Da mais exigente para a mais frouxa
+
+Em uma cadeia de else if, só um bloco roda: o primeiro cuja condição for
+verdadeira. Uma condição larga colocada antes esconde todas as mais
+específicas que vêm depois.
+
+A ordem também trabalha a seu favor. Chegar ao segundo teste já quer dizer
+que o primeiro falhou, e não é preciso repetir isso:
+
+    String faixa(int idade) {
+        if (idade < 12) {
+            return "criança";
+        } else if (idade < 18) {
+            return "adolescente";
+        } else {
+            return "adulto";
+        }
+    }
+
+    faixa(15)   // "adolescente"
+
+Vários if separados são outra coisa: cada um é testado por conta própria, e
+mais de um pode rodar.
+
+Onde se erra: esse engano compila e roda. Só testando os valores das divisas
+é que ele aparece.

@@ -1,0 +1,18 @@
+Os operadores lógicos param cedo
+
+&& e || avaliam da esquerda para a direita e param assim que a resposta está
+decidida. No &&, se o primeiro lado é falso, o segundo nem é olhado. No ||,
+se o primeiro é verdadeiro, também não.
+
+Isso serve de proteção. Dividir por zero lançaria uma exceção, mas aqui a
+divisão nunca chega a acontecer:
+
+    int pessoas = 0;
+    pessoas > 0 && 100 / pessoas > 10   // false
+
+Sem parênteses, o ! vem primeiro, depois o &&, depois o ||.
+
+Onde se erra: na hora de negar uma condição composta. O contrário de "tem
+sol e tem praia" é "não tem sol OU não tem praia". Ao inverter as partes, o
+&& vira || e vice-versa. Já & e |, com um caractere só, também existem, mas
+avaliam sempre os dois lados.

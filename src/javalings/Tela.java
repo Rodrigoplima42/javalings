@@ -133,6 +133,29 @@ final class Tela {
         }
     }
 
+    /** O botão de teoria: o que está por trás do exercício, sem entregar a resposta. */
+    static void teoria(Exercicio e) {
+        List<String> linhas = e.teoria().lines().toList();
+        if (linhas.isEmpty()) return;
+        System.out.println(amarelo(negrito("Teoria: " + linhas.getFirst())));
+        // Os exemplos de código são as linhas recuadas, coloridas juntas: um texto pode ocupar várias.
+        var codigo = new ArrayList<String>();
+        for (String linha : linhas.subList(1, linhas.size())) {
+            if (linha.startsWith("    ")) {
+                codigo.add(linha);
+                continue;
+            }
+            imprimirCodigo(codigo);
+            System.out.println(linha.isEmpty() ? "" : "  " + linha);
+        }
+        imprimirCodigo(codigo);
+    }
+
+    private static void imprimirCodigo(List<String> codigo) {
+        Realce.colorir(String.join("\n", codigo)).lines().forEach(linha -> System.out.println("  " + linha));
+        codigo.clear();
+    }
+
     static void solucao(Exercicio e) {
         System.out.println(apagado("Compare com uma solução possível: " + caminho(e.solucao())));
     }

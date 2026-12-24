@@ -1,0 +1,17 @@
+Todo inteiro tem um tamanho
+
+Um int ocupa 32 bits, e com isso dá para representar números de cerca de -2
+bilhões a 2 bilhões. Um long ocupa 64 bits e vai muito mais longe:
+
+    Integer.MAX_VALUE   // 2147483647
+    Long.MAX_VALUE      // 9223372036854775807
+
+Um número escrito no código também tem tipo, e é int, a menos que você diga
+outra coisa. Por isso o L é necessário mesmo quando a variável já é long: o
+número é lido antes, sozinho, e nessa hora ele já não cabe em um int.
+
+Onde se erra: a letra minúscula também vale, mas se confunde com o algarismo
+1. Use sempre L.
+
+Para contagens comuns, int basta. Use long para populações, milissegundos,
+tamanhos de arquivo e identificadores.

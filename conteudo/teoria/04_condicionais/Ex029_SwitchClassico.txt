@@ -1,0 +1,27 @@
+O case é uma porta de entrada
+
+No switch clássico, os cases não são blocos separados. São marcas de entrada
+em uma lista única de instruções. O Java pula para a marca certa e segue até
+o fim, ou até um break.
+
+    int dia = 7;
+    switch (dia) {
+        case 6:
+        case 7:
+            IO.println("fim de semana");
+            break;
+        default:
+            IO.println("dia útil");
+    }
+
+    // fim de semana
+
+Aqui isso é usado de propósito: dois cases dividem o mesmo código. Fora
+desse uso, um break esquecido faz o programa invadir o caso seguinte, sem
+aviso.
+
+O valor pode ser um inteiro, um char, um texto ou um enum. O default roda
+quando nada combina.
+
+Essa forma veio do C e aparece muito em código antigo. No próximo exercício
+está a moderna.

@@ -1,0 +1,22 @@
+Os números ficam entre as letras
+
+Pense nos números do substring como marcas entre as letras, e não em cima
+delas. O pedaço é o que está entre duas marcas:
+
+     p   r   o   s   a
+    0   1   2   3   4   5
+
+    "prosa".substring(1, 4)   // "ros"
+    "prosa".substring(3)      // "sa"
+
+Daí sai uma conta útil: o tamanho do pedaço é a subtração, de 1 a 4 são 3
+letras. E o fim de um pedaço é o começo do próximo, sem repetir nem perder
+nada.
+
+Muitas vezes a posição não é fixa, e o indexOf a descobre:
+
+    String email = "ana@site.com";
+    email.substring(0, email.indexOf("@"))   // "ana"
+
+Onde se erra: se o indexOf não acha, devolve -1, e o substring com uma marca
+fora do texto lança uma exceção.

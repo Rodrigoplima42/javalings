@@ -1,0 +1,20 @@
+Uma linha no lugar de vinte
+
+Uma classe que só guarda dados precisa sempre do mesmo: construtor, leitura
+dos campos, toString, equals. O record é uma declaração do que são os dados,
+e o compilador escreve o resto.
+
+    record Moeda(String nome, int centavos) {
+    }
+
+    new Moeda("real", 100)              // Moeda[nome=real, centavos=100]
+    new Moeda("real", 100).centavos()   // 100
+
+A comparação é a maior diferença. Em uma classe comum, o equals herdado só
+diz que sim para o mesmo objeto. Em um record, dois objetos com dados iguais
+são iguais.
+
+As chaves no fim podem ficar vazias ou ter métodos seus.
+
+Onde se erra: a leitura é com o nome do campo e parênteses, sem get. E o ==
+continua comparando endereços, mesmo com records: use equals.

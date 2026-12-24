@@ -1,0 +1,23 @@
+O caminho de uma exceção
+
+Quando algo falha, a execução normal para. A exceção sobe do método atual
+para quem o chamou, e assim por diante, até achar um catch que a aceite. Se
+não achar, o programa termina e mostra o caminho todo.
+
+    try {
+        int metade = 10 / 0;
+        IO.println("depois");
+    } catch (ArithmeticException e) {
+        IO.println("não deu: " + e.getMessage());
+    }
+
+    // não deu: / by zero
+
+O "depois" nunca aparece: o resto do try é abandonado no ponto da falha.
+
+O nome entre parênteses diz que tipo de falha você sabe tratar. As outras
+continuam subindo. Para descobrir qual usar, leia a primeira linha do erro.
+
+Onde se erra: um catch vazio. O erro some, e o programa segue com um
+resultado falso. Outro engano é capturar Exception, que segura também falhas
+que você nem imaginava.

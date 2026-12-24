@@ -1,0 +1,18 @@
+Para que impedir a mudança
+
+final é uma promessa conferida pelo compilador: este nome recebe um valor
+uma vez só. Quem lê o código pode confiar nele sem procurar o resto do
+programa.
+
+    final int DIAS = 7;
+    DIAS * 4    // 28
+    DIAS = 8;   // não compila
+
+Outra vantagem é dar nome aos números. Um 7 solto no meio de uma conta não
+explica nada, e DIAS, sim. Se um dia ele mudar, muda em um lugar só.
+
+O final também serve para variáveis comuns, com nome em minúsculas, quando
+você quer garantir que não vão mudar.
+
+Onde se erra: o final prende o nome, e não o conteúdo. Se a variável guarda
+um array ou uma lista, os itens de dentro ainda podem ser trocados.

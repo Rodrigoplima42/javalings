@@ -1,0 +1,22 @@
+O mesmo objeto ou o mesmo conteúdo
+
+Uma variável de objeto guarda um endereço. O == compara os endereços: é o
+mesmo objeto? O equals compara o que há dentro.
+
+O perigo é que, com textos, o == às vezes parece funcionar. O Java guarda um
+só exemplar de cada texto escrito no código, e todos apontam para ele:
+
+    String a = "oi";
+    String b = "oi";
+    String c = "o".concat("i");
+    a == b        // true
+    a == c        // false
+    a.equals(c)   // true
+
+Um texto digitado, lido de um arquivo ou montado durante o programa é outro
+objeto. Por isso o engano passa nos testes e falha no uso real.
+
+Para ignorar maiúsculas, há equalsIgnoreCase.
+
+Onde se erra: chamar equals em uma variável que é null lança uma exceção.
+Com o texto fixo na frente do ponto, isso não acontece.

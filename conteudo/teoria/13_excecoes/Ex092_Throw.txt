@@ -1,0 +1,26 @@
+Recusar um pedido
+
+Um método pode receber um pedido impossível. Devolver um valor qualquer
+esconde o problema, e quem chamou segue como se tivesse dado certo. Uma
+exceção não pode ser ignorada sem querer.
+
+O throw encerra o método no ato, como um return, mas o que sai é o erro:
+
+    String agendar(int hora) {
+        if (hora < 0 || hora > 23) {
+            throw new IllegalArgumentException("hora inválida: " + hora);
+        }
+        return "marcado às " + hora + "h";
+    }
+
+    agendar(9)    // "marcado às 9h"
+    agendar(25)   // IllegalArgumentException
+
+O costume é conferir no começo. Dali em diante, o método trabalha sabendo
+que está tudo certo.
+
+IllegalArgumentException é para um valor que não serve. Quando o objeto é
+que não está pronto, usa-se IllegalStateException.
+
+Na mensagem, conte o que veio de errado. Alguém vai lê-la tentando entender
+o que houve.

@@ -1,0 +1,20 @@
+Uma ordem e uma pergunta
+
+O = é uma ordem: "guarde isto". O == é uma pergunta: "são iguais?", e a
+resposta é true ou false. O if precisa de uma resposta.
+
+Em Java, guardar também produz um valor, que é o que foi guardado. Com um
+int, isso dá um int, o if não o aceita, e o compilador avisa. É uma proteção
+que o C não tem.
+
+Mas há um caso em que o engano passa, quando a variável já é boolean:
+
+    boolean ligado = false;
+    if (ligado = true) {
+        IO.println("entrou!");
+    }
+
+    // entrou!
+
+Por isso, com um boolean, não compare: escreva só if (ligado) ou if
+(!ligado). É mais curto e não há como errar o sinal.

@@ -1,0 +1,25 @@
+Um caso particular
+
+A herança diz que um tipo é um caso particular de outro. A classe filha
+recebe o que a mãe tem e acrescenta o que é só dela.
+
+    class Veiculo {
+        String ligar() {
+            return "vrum";
+        }
+    }
+
+    class Moto extends Veiculo {
+    }
+
+    new Moto().ligar()   // "vrum"
+
+A mãe não ganha nada: o que for criado na filha é só da filha. E cada classe
+pode ter uma mãe só.
+
+Antes de usar extends, faça a pergunta "é um?". Uma moto é um veículo. Mas
+um carro tem um motor, e não é um motor. Nesse caso, guarde o motor em um
+atributo.
+
+Onde se erra: o que é private na mãe existe na filha, mas ela não consegue
+acessá-lo direto. Precisa usar os métodos da mãe.

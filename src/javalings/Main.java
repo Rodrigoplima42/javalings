@@ -10,12 +10,13 @@ public final class Main {
               (sem comando)       modo interativo: reavalia a cada vez que você salva o arquivo
               rodar [n]           avalia um exercício uma vez
               dica [n] [quantas]  mostra a primeira dica, ou as primeiras "quantas"
+              teoria [n]          explica a teoria por trás do exercício
               lista               mostra todos os exercícios e o que já foi feito
               recomecar <n>       devolve o exercício ao estado original
               validar             confere o conteúdo do curso (para quem edita os exercícios)
               ajuda               mostra este texto
 
-            Sem o número, rodar e dica usam o primeiro exercício pendente.""";
+            Sem o número, rodar, dica e teoria usam o primeiro exercício pendente.""";
 
     private Main() {}
 
@@ -54,6 +55,13 @@ public final class Main {
                 int quantas = args.length > 2 ? numero(args[2]).orElse(1) : 1;
                 Tela.cabecalho(curso, e.get());
                 Tela.dicas(e.get(), executor.avaliar(e.get(), e.get().arquivo()), quantas);
+                return 0;
+            }
+            case "teoria" -> {
+                Optional<Exercicio> e = escolher(args, curso);
+                if (e.isEmpty()) return 1;
+                Tela.cabecalho(curso, e.get());
+                Tela.teoria(e.get());
                 return 0;
             }
             case "lista" -> {

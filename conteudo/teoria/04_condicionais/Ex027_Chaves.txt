@@ -1,0 +1,21 @@
+O recuo é para pessoas
+
+Para o compilador, espaços e linhas não significam nada. Ele só enxerga as
+chaves. Sem elas, o if controla uma única instrução, e a seguinte está fora,
+por mais recuada que esteja.
+
+    boolean chove = false;
+    if (chove)
+        IO.println("Leve o guarda-chuva");
+        IO.println("Boa viagem");
+
+    // Boa viagem
+
+O código parece dizer uma coisa e faz outra. Um engano assim já causou uma
+falha de segurança famosa nos aparelhos da Apple, em 2014: uma linha
+repetida ficou fora do if e pulava uma verificação.
+
+Por isso, o costume é usar chaves sempre, mesmo com uma instrução só. Quando
+alguém acrescentar a segunda linha, ela já cai no lugar certo.
+
+O mesmo vale para else, for e while.

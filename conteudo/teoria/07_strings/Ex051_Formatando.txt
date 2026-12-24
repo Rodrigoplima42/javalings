@@ -1,0 +1,19 @@
+Lacunas e formatos
+
+Emendar textos com + fica difícil de ler quando há muitos pedaços. Com
+lacunas, você escreve a frase inteira e diz, em cada ponto, que tipo de
+valor entra ali. Os valores vêm depois, na mesma ordem.
+
+    "%s: %d%%".formatted("Bateria", 80)   // "Bateria: 80%"
+    "%03d".formatted(7)                   // "007"
+    "%5d|".formatted(42)                  // "   42|"
+
+Um número antes da letra diz a largura mínima, e um zero na frente dele
+preenche com zeros. Para mostrar o próprio sinal de porcentagem, escreva
+dois.
+
+Onde se erra: o compilador não confere se o valor combina com a lacuna. Um
+texto em um %d só falha quando a linha roda, com
+IllegalFormatConversionException. E a vírgula ou o ponto dos decimais seguem
+o idioma do computador, o que pode mudar o resultado de uma máquina para
+outra.

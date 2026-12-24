@@ -1,0 +1,19 @@
+A condição e o bloco
+
+O if avalia a condição e, se ela for verdadeira, roda o bloco entre chaves.
+Se for falsa, pula para depois dele. Os parênteses fazem parte da escrita: é
+por eles que o compilador sabe onde a condição acaba.
+
+    int saldo = 50;
+    if (saldo < 100) {
+        IO.println("Saldo baixo");
+    }
+    IO.println("Fim do extrato");
+
+A condição precisa ser um boolean. Em outras linguagens, zero ou um texto
+vazio valem como falso. Em Java, não: um int no lugar da condição não
+compila.
+
+Onde se erra: um ponto e vírgula logo depois dos parênteses. Ele é uma
+instrução vazia, e o if passa a controlar só ela. O bloco seguinte roda
+sempre, e o programa compila sem reclamar.

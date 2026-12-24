@@ -1,0 +1,22 @@
+Achar pela chave
+
+Em uma lista, você acha pela posição. Em um mapa, pela chave, que pode ser
+um nome, um código, uma data. Cada chave aparece uma vez só: guardar de novo
+troca o valor.
+
+    Map<String, Integer> idades = new HashMap<>();
+    idades.put("Ana", 20);
+    idades.put("Ana", 21);
+    idades.get("Ana")           // 21
+    idades.get("Rui")           // null
+    idades.containsKey("Rui")   // false
+
+O null do get é um perigo escondido. Se o resultado vai para um int, o Java
+tenta tirar um número de onde não há nada, e o programa cai com
+NullPointerException em uma linha que parece inocente.
+
+Para percorrer, há keySet, com as chaves, values, com os valores, e
+entrySet, com os pares.
+
+Onde se erra: contar com a ordem. Um HashMap não a guarda, e ela pode mudar
+conforme ele cresce.

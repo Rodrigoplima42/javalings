@@ -1,0 +1,23 @@
+Um laço para cada posição
+
+O molde é sempre o mesmo: começar em 0, continuar enquanto a posição for
+menor que o tamanho, andar de um em um. Usar length, em vez de um número,
+faz o laço servir para qualquer array.
+
+Percorrer pelas posições é útil quando você precisa delas, como para
+comparar cada item com o anterior:
+
+    int[] vendas = {3, 8, 5};
+    int subidas = 0;
+    for (int i = 1; i < vendas.length; i++) {
+        if (vendas[i] > vendas[i - 1]) {
+            subidas++;
+        }
+    }
+    subidas   // 1
+
+Aqui ele começa em 1, porque o primeiro item não tem anterior.
+
+Onde se erra: uma volta a mais. O programa soma tudo direitinho e só então
+cai, tentando ler o lugar que não existe. Se o erro aparece no fim, olhe a
+condição.

@@ -1,0 +1,22 @@
+Quando usar o while
+
+O while testa a condição, roda o bloco, volta e testa de novo. Se ela já
+começa falsa, o bloco não roda nenhuma vez.
+
+Use for quando você sabe quantas voltas quer, e while quando só sabe a hora
+de parar. Quantos meses um dinheiro leva para dobrar, rendendo 10% ao mês?
+
+    double valor = 100;
+    int meses = 0;
+    while (valor < 200) {
+        valor *= 1.1;
+        meses++;
+    }
+    meses   // 8
+
+Alguma coisa dentro do bloco precisa levar a condição a ficar falsa. Se nada
+muda, é um laço infinito, e o programa fica ali para sempre. No terminal,
+Ctrl+C o interrompe.
+
+Onde se erra: no for, o passo tem lugar reservado. No while, ele é por sua
+conta, e é fácil de esquecer.

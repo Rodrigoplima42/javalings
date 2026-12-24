@@ -24,6 +24,7 @@ final class ModoInterativo {
     private byte[] conteudo;
     private int dicasVisiveis;
     private boolean confirmandoRecomeco;
+    private boolean naTeoria;
     private String aviso = "";
 
     ModoInterativo(Curso curso, Executor executor, Terminal terminal) {
@@ -47,14 +48,20 @@ final class ModoInterativo {
     /** Devolve false quando é hora de sair. */
     private boolean tratar(int tecla) throws IOException, InterruptedException {
         boolean confirmou = confirmandoRecomeco && Character.toLowerCase(tecla) == 'r';
+        boolean estavaNaTeoria = naTeoria;
         if (tecla != Terminal.ENTER) {
             confirmandoRecomeco = false;
+            naTeoria = false;
             aviso = "";
         }
         switch (Character.toLowerCase(tecla)) {
             case 'd' -> {
                 if (dicasVisiveis == atual.dicas().size()) aviso = "Essas são todas as dicas deste exercício.";
                 else dicasVisiveis++;
+                desenhar();
+            }
+            case 'e' -> {
+                naTeoria = !estavaNaTeoria;
                 desenhar();
             }
             case 'n' -> {
@@ -80,7 +87,7 @@ final class ModoInterativo {
             case 's', 'q', Terminal.FIM -> {
                 return false;
             }
-            default -> { }
+            default -> naTeoria = estavaNaTeoria; // a tela continua como está
         }
         return true;
     }
@@ -105,6 +112,7 @@ final class ModoInterativo {
     private void avaliar() throws IOException, InterruptedException {
         aviso = "";
         confirmandoRecomeco = false;
+        naTeoria = false;
         terminal.limpar();
         Tela.cabecalho(curso, atual);
         System.out.println(apagado("Compilando..."));
@@ -121,9 +129,8 @@ final class ModoInterativo {
     private void desenhar() {
         terminal.limpar();
         Tela.cabecalho(curso, atual);
-        Tela.resultado(resultado);
-        if (passou()) Tela.solucao(atual);
-        if (dicasVisiveis > 0) Tela.dicas(atual, resultado, dicasVisiveis);
+        if (naTeoria) Tela.teoria(atual);
+        else desenharResultado();
         if (!aviso.isEmpty()) {
             System.out.println();
             System.out.println(amarelo(aviso));
@@ -132,12 +139,19 @@ final class ModoInterativo {
         System.out.println(botoes());
     }
 
+    private void desenharResultado() {
+        Tela.resultado(resultado);
+        if (passou()) Tela.solucao(atual);
+        if (dicasVisiveis > 0) Tela.dicas(atual, resultado, dicasVisiveis);
+    }
+
+    /** Em duas linhas, para caber em 80 colunas: as do exercício e as do curso. */
     private String botoes() {
         String dica = dicasVisiveis == 0 ? "dica" : "mais dica";
         String seguir = passou() ? botao("n", "próximo") : botao("p", "pular");
-        String linha = botao("d", dica) + seguir + botao("l", "lista") + botao("r", "recomeçar")
-                + botao("t", "resetar tudo") + botao("s", "sair");
-        return terminal.teclaDireta() ? linha : linha + apagado("(tecla + Enter)");
+        String linhas = botao("d", dica) + botao("e", naTeoria ? "voltar" : "teoria") + seguir + "\n"
+                + botao("l", "lista") + botao("r", "recomeçar") + botao("t", "resetar tudo") + botao("s", "sair");
+        return terminal.teclaDireta() ? linhas : linhas + apagado("(tecla + Enter)");
     }
 
     private static String botao(String tecla, String nome) {

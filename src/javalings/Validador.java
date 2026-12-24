@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.concurrent.Callable;
 import java.util.concurrent.Executors;
 
-/** Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas. */
+/** Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas e teoria. */
 final class Validador {
     private static final int MINIMO_DICAS = 2;
 
@@ -46,6 +46,7 @@ final class Validador {
         if (e.dicas().size() < MINIMO_DICAS) {
             problemas.add(e.nome() + ": tem menos de " + MINIMO_DICAS + " dicas");
         }
+        if (e.teoria().isEmpty()) problemas.add(e.nome() + ": falta a teoria");
         return problemas;
     }
 }

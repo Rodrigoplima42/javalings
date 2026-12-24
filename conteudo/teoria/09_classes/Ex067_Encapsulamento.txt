@@ -1,0 +1,29 @@
+Quem pode mexer
+
+private restringe o acesso ao código da própria classe. O resto do programa
+usa os métodos que ela oferece, e só eles. A classe passa a ser responsável
+pelo que guarda.
+
+Isso dá liberdade para mudar por dentro. Aqui, a temperatura é guardada em
+Celsius, mas quem usa não precisa saber:
+
+    class Termometro {
+        private double celsius;
+
+        void setFahrenheit(double f) {
+            celsius = (f - 32) * 5 / 9;
+        }
+
+        double getCelsius() {
+            return celsius;
+        }
+    }
+
+    var forno = new Termometro();
+    forno.setFahrenheit(212);
+    forno.getCelsius()   // 100.0
+
+Os nomes com get e set são só um costume, muito comum em Java.
+
+Onde se erra: criar get e set para tudo, sem pensar. Prefira métodos que
+dizem o que acontece, como depositar ou alugar.

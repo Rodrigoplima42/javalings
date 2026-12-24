@@ -1,0 +1,25 @@
+A versão em texto de um objeto
+
+Toda classe herda alguns métodos de uma classe chamada Object, e toString é
+um deles. A versão herdada só sabe dizer o nome da classe e um código. Ao
+escrever a sua, você a substitui.
+
+    class Hora {
+        int hora = 9;
+
+        @Override
+        public String toString() {
+            return hora + "h";
+        }
+    }
+
+    "Começa às " + new Hora()   // "Começa às 9h"
+
+Ninguém chamou o método ali: o + faz isso sozinho, e as funções de imprimir
+também.
+
+Ele precisa ser public, porque é assim em Object, e uma versão nova não pode
+ser mais restrita que a original. Deve devolver o texto, e não imprimi-lo.
+
+Onde se erra: escrever tostring, com minúscula. É outro método, que ninguém
+chama. O @Override faz o compilador avisar.

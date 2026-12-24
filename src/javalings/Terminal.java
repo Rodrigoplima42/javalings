@@ -94,6 +94,7 @@ final class Terminal implements AutoCloseable {
     static String verde(String s) { return cor("32", s); }
     static String vermelho(String s) { return cor("31", s); }
     static String amarelo(String s) { return cor("33", s); }
+    static String magenta(String s) { return cor("35", s); }
     static String ciano(String s) { return cor("36", s); }
     static String negrito(String s) { return cor("1", s); }
     static String apagado(String s) { return cor("2", s); }

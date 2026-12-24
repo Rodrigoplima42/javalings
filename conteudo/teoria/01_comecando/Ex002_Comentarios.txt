@@ -1,0 +1,17 @@
+Para que servem os comentários
+
+Um programa é lido muito mais vezes do que é escrito. O comentário é um
+recado para quem vai ler, inclusive você, meses depois. Os melhores contam o
+porquê, e não o que o código já diz.
+
+Também servem para desligar uma linha por um tempo, enquanto você testa.
+
+Existe uma terceira forma, que começa com /** e fica logo acima de um método
+ou de uma classe. É a documentação: os editores a mostram quando você passa
+o mouse no nome.
+
+Onde se erra: um comentário de várias linhas não pode ter outro igual
+dentro, porque o primeiro asterisco-barra já fecha tudo. E duas barras
+dentro de aspas são só texto:
+
+    IO.println("http://exemplo.com");   // http://exemplo.com

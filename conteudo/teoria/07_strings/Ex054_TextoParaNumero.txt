@@ -1,0 +1,18 @@
+Os mesmos sinais, outro valor
+
+O texto "10" é formado por dois caracteres, um 1 e um 0. O número 10 é uma
+quantidade. Para o Java, não têm relação, e ele não converte um no outro
+sozinho, porque nem todo texto é um número.
+
+    "12" + 1                    // "121"
+    Integer.parseInt("12") + 1  // 13
+    Integer.parseInt("doze")    // NumberFormatException
+
+O mesmo existe para outros tipos, como Double.parseDouble. No sentido
+contrário, String.valueOf(12) dá um texto.
+
+Tudo o que vem de fora do programa chega como texto: o que se digita, os
+arquivos, as páginas da internet. Por isso essa conversão aparece tanto.
+
+Onde se erra: um espaço basta para falhar. " 10" não é aceito. O costume é
+usar strip antes de converter.

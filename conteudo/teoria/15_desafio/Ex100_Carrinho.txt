@@ -1,0 +1,29 @@
+Juntando as peças
+
+Um programa maior se organiza dividindo responsabilidades. Aqui, o record
+cuida de um item e das contas que dizem respeito só a ele. A classe cuida da
+coleção e das regras.
+
+Três ideias ajudam:
+
+- Cada conta mora com seus dados. Se o item sabe calcular o próprio valor,
+  quem o usa só precisa perguntar.
+- Confira na entrada. Se nada inválido entra na lista, os outros métodos não
+  precisam se preocupar com isso. E, com a lista private, não há outra
+  entrada.
+- Resolva um pedaço por vez. Os testes descrevem o que se espera: faça
+  passar o primeiro antes de olhar o seguinte.
+
+    class Estante {
+        private final List<String> livros = new ArrayList<>();
+
+        void guardar(String titulo) {
+            if (titulo.isBlank()) {
+                throw new IllegalArgumentException("livro sem título");
+            }
+            livros.add(titulo);
+        }
+    }
+
+Onde se erra: escrever tudo e só então testar. Com quatro partes novas, fica
+difícil saber qual delas falhou.

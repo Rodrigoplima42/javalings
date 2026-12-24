@@ -1,0 +1,26 @@
+Nascer pronto
+
+O construtor existe para que nenhum objeto comece a vida incompleto. Se ele
+pede um dado, é impossível criar o objeto sem informá-lo, e quem confere é o
+compilador.
+
+    class Caixa {
+        int lado;
+
+        Caixa(int medida) {
+            lado = medida;
+        }
+    }
+
+    new Caixa(3).lado        // 3
+    Caixa c = new Caixa();   // não compila
+
+Quando a classe não tem construtor nenhum, o Java fornece um vazio. É por
+isso que new Gato() funcionava antes. Ao escrever o primeiro, esse presente
+some.
+
+Uma classe pode ter vários, com parâmetros diferentes, como na sobrecarga de
+métodos.
+
+Onde se erra: colocar void na frente. O Java passa a entender que é um
+método comum, que por acaso tem o nome da classe, e ele não roda na criação.

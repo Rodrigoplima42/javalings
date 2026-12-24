@@ -1,0 +1,18 @@
+Por que um texto não muda
+
+Strings são imutáveis: depois de criadas, ficam como estão. Isso permite que
+várias variáveis apontem para o mesmo texto sem que uma estrague o da outra.
+
+O que muda é a variável, que pode passar a apontar para um texto novo. Os
+métodos de String devolvem o resultado, e cabe a você guardá-lo ou usá-lo
+ali mesmo.
+
+    "banana".replace("a", "o")        // "bonono"
+    "  Ana ".strip().toLowerCase()    // "ana"
+    "arroz".startsWith("ar")          // true
+
+Quando o resultado também é uma String, dá para emendar um método no outro,
+da esquerda para a direita.
+
+Onde se erra: chamar o método e seguir em frente. O programa compila, o
+texto novo é criado e descartado, e o original continua igual.

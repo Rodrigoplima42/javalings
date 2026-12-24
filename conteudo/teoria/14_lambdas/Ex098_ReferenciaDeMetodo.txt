@@ -1,0 +1,18 @@
+O nome no lugar da chamada
+
+Os dois pontos duplos se referem a um método sem chamá-lo. É como entregar a
+receita em vez do bolo: quem recebe é que vai usá-la, uma vez para cada
+item. O Java descobre como encaixar os argumentos.
+
+    Stream.of("1", "20").map(Integer::parseInt).toList()   // [1, 20]
+    Stream.of(3, -5).map(Math::abs).toList()               // [3, 5]
+
+Nesses dois, o método é static, e cada item vai como argumento. Quando o
+método é do próprio item, usa-se o nome da classe dele, e o item vira o
+objeto da chamada.
+
+Existe também System.out::println, com um objeto antes, e ArrayList::new,
+para um construtor.
+
+Onde se erra: colocar parênteses no fim, o que seria uma chamada, ou usar um
+ponto comum. Se for preciso passar mais algum valor, volte à lambda.

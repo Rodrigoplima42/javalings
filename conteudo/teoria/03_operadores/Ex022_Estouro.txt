@@ -1,0 +1,20 @@
+Dar a volta sem avisar
+
+Um int tem 32 bits. Quando uma conta passa do limite, os bits que não cabem
+são descartados, e o que sobra é outro número, muitas vezes negativo. Não há
+erro nem aviso.
+
+    100_000 * 100_000    // 1410065408
+    100_000L * 100_000   // 10000000000
+
+Assim como na divisão, quem decide é o tipo dos números da conta. Guardar em
+um long não ajuda se os dois lados são int: a volta já aconteceu. Basta um
+deles ser long para a conta toda ser feita com 64 bits.
+
+Se passar do limite é um problema que você quer descobrir na hora, há
+métodos que conferem:
+
+    Math.addExact(Integer.MAX_VALUE, 1)   // ArithmeticException
+
+Onde se erra: somas de muitos valores, fatoriais e contas com milissegundos.
+São os casos em que um int estoura antes do que se imagina.

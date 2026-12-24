@@ -1,0 +1,25 @@
+Fechar aconteça o que acontecer
+
+Arquivos e conexões são recursos emprestados pelo sistema, e em número
+limitado. Se uma exceção acontece antes da linha que os devolve, eles ficam
+presos. O try com parênteses garante a devolução em qualquer caminho.
+
+    class Recurso implements AutoCloseable {
+        public void close() {
+            IO.println("fechou");
+        }
+    }
+
+    try (var r = new Recurso()) {
+        IO.println("usando");
+    }
+
+    // usando
+    // fechou
+
+Vale para qualquer classe que implemente AutoCloseable. O recurso pode ser
+criado ali mesmo, entre os parênteses, e então só existe dentro do bloco.
+Com mais de um, eles são fechados na ordem contrária à da abertura.
+
+Onde se erra: um try sozinho, sem catch, sem finally e sem recurso, não
+serve para nada, e o compilador o recusa.

@@ -1,0 +1,23 @@
+Mudar criando outro
+
+Um dado que não muda é fácil de entender: você pode passá-lo para qualquer
+método sem medo de que volte diferente. Por isso os campos de um record são
+fixados na criação.
+
+A "mudança" vira um objeto novo, e um método pode cuidar disso:
+
+    record Conta(String dono, int saldo) {
+        Conta depositar(int valor) {
+            return new Conta(dono, saldo + valor);
+        }
+    }
+
+    Conta antes = new Conta("Ana", 10);
+    Conta depois = antes.depositar(5);
+    antes.saldo()    // 10
+    depois.saldo()   // 15
+
+É a mesma ideia dos métodos de String, que devolvem outro texto.
+
+Onde se erra: criar o novo e não guardá-lo em lugar nenhum. E a proteção é
+só dos campos: se um deles é uma lista, os itens dela ainda podem mudar.

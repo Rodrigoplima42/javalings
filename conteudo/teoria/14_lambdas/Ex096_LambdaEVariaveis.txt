@@ -1,0 +1,20 @@
+A lambda leva uma cópia
+
+Uma lambda pode rodar muito depois de ser criada, quando o método em volta
+já acabou e suas variáveis não existem mais. Por isso ela guarda uma cópia
+do valor.
+
+    int taxa = 5;
+    Function<Integer, Integer> comTaxa = preco -> preco + taxa;
+    comTaxa.apply(10)   // 15
+
+Se a variável pudesse mudar, haveria dois valores com o mesmo nome, e
+ninguém saberia qual vale. O Java evita a confusão exigindo que ela nunca
+mude: ou é final, ou poderia ser (effectively final).
+
+A regra é só para variáveis locais. Atributos podem mudar, porque a cópia é
+do endereço do objeto.
+
+Onde se erra: tentar contornar a regra com um array de um item só. Compila,
+mas esconde a mudança. Se o que você quer é acumular, um laço diz isso com
+clareza.

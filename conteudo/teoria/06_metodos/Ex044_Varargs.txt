@@ -1,0 +1,20 @@
+Um array disfarçado
+
+Os três pontos são um conforto para quem chama. Por baixo, o Java junta os
+argumentos em um array, e é um array que o método recebe. Sem argumentos,
+ele vem vazio, e um laço sobre ele não dá nenhuma volta.
+
+    int quantos(String... nomes) {
+        return nomes.length;
+    }
+
+    quantos()               // 0
+    quantos("Ana", "Rui")   // 2
+
+Como é um array, dá para passar um pronto também.
+
+Muitos métodos do Java são assim. Um deles é o formatted, que preenche
+lacunas em um texto e aceita quantos valores forem necessários.
+
+Onde se erra: só pode haver um parâmetro desse tipo, e ele precisa ser o
+último. De outro modo, o Java não saberia onde ele acaba e o próximo começa.

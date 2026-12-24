@@ -1,0 +1,29 @@
+A mãe vem primeiro
+
+Um objeto da classe filha contém a parte da mãe, e essa parte precisa ser
+construída também. Se você não escreve a chamada, o Java tenta super(), sem
+argumentos. Quando a mãe exige algum, essa tentativa falha, e o erro aparece
+no construtor da filha.
+
+O super também serve para usar a versão da mãe de um método que a filha
+substituiu:
+
+    class Cafe {
+        String nome() {
+            return "café";
+        }
+    }
+
+    class CafeComLeite extends Cafe {
+        @Override
+        String nome() {
+            return super.nome() + " com leite";
+        }
+    }
+
+    new CafeComLeite().nome()   // "café com leite"
+
+Assim a filha acrescenta em vez de refazer. Se a mãe mudar, ela acompanha.
+
+Onde se erra: copiar para a filha o que o construtor da mãe já faz. Passe os
+valores para cima, e deixe cada classe cuidar dos próprios atributos.

@@ -1,0 +1,19 @@
+A saída é um fio contínuo
+
+Pense na tela como um texto que vai crescendo. Cada chamada escreve a partir
+de onde a anterior parou. O println escreve o texto e, no fim, uma quebra de
+linha. O print escreve só o texto.
+
+    IO.print("2");
+    IO.print("5");
+    IO.println(" graus");
+
+    // 25 graus
+
+A quebra de linha também é um caractere, que se escreve \n dentro das aspas.
+IO.println("oi") e IO.print("oi\n") fazem a mesma coisa. E IO.println(), sem
+nada, só pula a linha.
+
+Onde se erra: nenhum dos dois coloca espaços por conta própria. Se duas
+palavras saem grudadas, o espaço precisa estar dentro das aspas de uma
+delas.

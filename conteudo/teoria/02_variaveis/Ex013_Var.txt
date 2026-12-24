@@ -1,0 +1,18 @@
+O tipo continua lá
+
+Com var, o compilador olha o valor da direita e escreve o tipo por você. O
+resultado é idêntico ao da forma longa, e o tipo fica decidido para sempre.
+
+    var total = 10;
+    total = 25;
+    total = "dez";   // não compila
+
+É por isso que o valor precisa estar na mesma linha: sem ele, não há de onde
+descobrir o tipo. Pelo mesmo motivo, var x = null não serve.
+
+Só vale para variáveis locais. Parâmetros de método e atributos de classe
+precisam do tipo escrito.
+
+Quando usar: se o tipo já está claro à direita, como em var nomes = new
+ArrayList<String>(), o var evita repetição. Se quem lê precisaria adivinhar,
+como em var x = calcular(), escreva o tipo.

@@ -1,0 +1,23 @@
+Qual dos dois nomes
+
+Quando dois nomes iguais são visíveis, vale o mais próximo. Dentro do
+construtor, o parâmetro está mais perto que o atributo e o encobre. O this é
+o próprio objeto, e this.algo não deixa dúvida.
+
+    class Circulo {
+        int raio;
+
+        Circulo(int raio) {
+            this.raio = Math.abs(raio);
+        }
+    }
+
+    new Circulo(-4).raio   // 4
+
+Repetir o nome é o costume em Java, porque o parâmetro e o atributo são a
+mesma ideia. O this só é obrigatório quando há essa confusão. Fora dela, é
+opcional.
+
+Onde se erra: sem ele, a linha guarda o parâmetro nele mesmo. O programa
+compila, o atributo fica com o valor padrão, e o problema só aparece bem
+depois, quando alguém lê null ou 0 e não sabe de onde veio.

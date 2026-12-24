@@ -10,8 +10,8 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 /**
- * Um exercício do curso. O original, a solução e as dicas ficam em conteudo/ e nunca mudam;
- * o aluno edita a cópia que está em exercicios/.
+ * Um exercício do curso. O original, a solução, as dicas e a teoria ficam em conteudo/ e nunca
+ * mudam; o aluno edita a cópia que está em exercicios/.
  */
 record Exercicio(Path raiz, String topico, String nome) {
 
@@ -45,6 +45,12 @@ record Exercicio(Path raiz, String topico, String nome) {
     List<String> dicas() {
         Path arquivo = raiz.resolve("conteudo/dicas").resolve(topico).resolve(nome + ".txt");
         return Stream.of(ler(arquivo).split("(?m)^~$")).map(String::strip).toList();
+    }
+
+    /** O que está por trás do exercício. A primeira linha é o título. Vazio se não houver. */
+    String teoria() {
+        Path arquivo = raiz.resolve("conteudo/teoria").resolve(topico).resolve(nome + ".txt");
+        return Files.exists(arquivo) ? ler(arquivo).strip() : "";
     }
 
     /** A saída esperada fica nos comentários do cabeçalho, para o aluno também poder ver. */

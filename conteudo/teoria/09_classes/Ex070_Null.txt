@@ -1,0 +1,20 @@
+Um endereço que não leva a lugar nenhum
+
+Uma variável de objeto guarda um endereço, e null é a ausência dele.
+Comparar com null é permitido, imprimir também. O que não dá é seguir o
+endereço: chamar um método ou ler um atributo.
+
+    String apelido = null;
+    apelido == null                          // true
+    apelido != null && apelido.length() > 3  // false
+    apelido.length()                         // NullPointerException
+
+Na terceira linha, o && para no primeiro lado e protege o segundo. A ordem
+importa: invertida, ela cairia.
+
+A mensagem da exceção diz o que estava null e o que se tentou fazer. Leia-a
+inteira, porque ela costuma apontar direto o culpado.
+
+Onde se erra: tratar o null longe de onde ele nasceu. O melhor é evitar que
+apareça, dando valores no construtor. E null não é "": um texto vazio existe
+e tem tamanho 0.

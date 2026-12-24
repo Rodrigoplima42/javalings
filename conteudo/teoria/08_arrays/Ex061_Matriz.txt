@@ -1,0 +1,22 @@
+Uma tabela feita de linhas
+
+Não existe um tipo "tabela" em Java. O que existe é um array em que cada
+item é, por sua vez, um array. O primeiro par de colchetes escolhe a linha,
+e o segundo, o item dentro dela.
+
+Como cada linha é um array independente, elas podem ter tamanhos diferentes:
+
+    int[][] escada = {
+        {1},
+        {2, 3},
+        {4, 5, 6}
+    };
+    escada.length      // 3
+    escada[1].length   // 2
+    escada[2][0]       // 4
+
+Para criar uma tabela de zeros, new int[2][3] dá 2 linhas de 3 colunas.
+
+Onde se erra: usar o número de linhas no lugar do de colunas. Em uma tabela
+quadrada funciona por sorte, e o engano só aparece quando as medidas são
+diferentes.

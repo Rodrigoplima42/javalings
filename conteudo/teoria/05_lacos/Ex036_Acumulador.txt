@@ -1,0 +1,18 @@
+O valor inicial de um acumulador
+
+Um acumulador é uma variável criada antes do laço, que a cada volta junta o
+valor novo com o que já tinha. Ela começa com um valor neutro, que não muda
+o resultado: 0 para somas, 1 para multiplicações, "" para textos.
+
+    int potencia = 1;
+    for (int i = 0; i < 10; i++) {
+        potencia *= 2;
+    }
+    potencia   // 1024
+
+Repare que o operador lê o valor atual antes de guardar o novo. Um = sozinho
+joga fora tudo o que foi juntado, e no fim sobra só a última volta.
+
+Onde se erra: criar o acumulador dentro do laço, o que o faz nascer de novo
+a cada volta. Outro engano é colocar o return dentro das chaves do laço, e o
+método acaba logo na primeira.

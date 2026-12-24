@@ -1,0 +1,19 @@
+Perguntar o tipo verdadeiro
+
+O compilador só deixa chamar o que o tipo da variável garante. Em um Object,
+quase nada é garantido, mesmo que o objeto lá dentro seja uma String. O
+instanceof pergunta na hora de rodar e, se a resposta for sim, já entrega
+uma variável do tipo certo.
+
+    Object coisa = 42;
+    coisa instanceof Integer n && n > 40   // true
+    null instanceof String                 // false
+    (String) coisa                         // ClassCastException
+
+A última linha é o jeito antigo: converter à força. Se o tipo não for
+aquele, o programa cai. A pergunta evita isso, e ainda responde false para
+null.
+
+Onde se erra: usar instanceof para escolher comportamento entre classes
+suas. Uma sequência deles em geral pede um método na classe mãe ou em uma
+interface, com uma versão em cada filha.

@@ -1,0 +1,18 @@
+Declarar uma vez, atribuir muitas
+
+Com o tipo na frente, a linha cria uma variável. Sem o tipo, ela troca o
+valor de uma que já existe. São duas operações diferentes, que só se
+parecem.
+
+    int saldo = 100;
+    saldo = saldo - 30;
+    saldo   // 70
+
+Na segunda linha, o Java calcula primeiro o lado direito, com o valor
+antigo, e só depois guarda o resultado.
+
+O valor muda, mas o tipo, não. Um int continua sendo int até o fim.
+
+Onde se erra: repetir o tipo por hábito. A mensagem é already defined, ou
+"já foi definida". Se o que você queria era mesmo outra variável, dê a ela
+outro nome. Isso vale em todo o bloco e nos blocos de dentro dele.

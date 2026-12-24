@@ -1,0 +1,20 @@
+As três partes do for
+
+A primeira parte roda uma vez, no começo. A segunda é testada antes de cada
+volta. A terceira roda depois de cada volta, e então a condição é testada de
+novo.
+
+    int voltas = 0;
+    for (int i = 0; i < 5; i++) {
+        voltas++;
+    }
+    voltas   // 5
+
+Começar do 0 e usar < é o costume, porque a conta fica direta: i < 5 dá 5
+voltas, de 0 a 4. Começando do 1, a mesma condição dá uma a menos.
+
+A variável do for só existe dentro dele.
+
+Onde se erra: ficar um a mais ou um a menos. É o engano mais comum com laços
+em qualquer linguagem. Na dúvida, simule no papel a primeira e a última
+volta.

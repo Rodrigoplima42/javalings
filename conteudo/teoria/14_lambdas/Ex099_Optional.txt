@@ -1,0 +1,21 @@
+Uma ausência que se vê
+
+Um método que pode devolver null não avisa disso em lugar nenhum. Quem chama
+descobre da pior forma. Um Optional coloca a possibilidade no tipo: para
+chegar ao valor, você precisa dizer o que fazer se ele faltar.
+
+    Optional<String> vazio = Optional.empty();
+    vazio.isPresent()   // false
+    vazio.get()         // NoSuchElementException
+
+    Optional.of("ana").map(n -> n.length())   // Optional[3]
+
+O map transforma o que está dentro, se houver algo. Se a caixa está vazia,
+continua vazia, e nada falha.
+
+Usar get sem pensar traz de volta o problema do null, só que com outra
+exceção. Quando a falta do valor é mesmo um erro, há orElseThrow, que deixa
+isso claro.
+
+Onde se erra: usá-lo para tudo. Ele foi feito para o retorno de métodos, e
+não para atributos e parâmetros.

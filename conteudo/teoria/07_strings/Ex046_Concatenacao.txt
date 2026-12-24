@@ -1,0 +1,21 @@
+Um sinal, dois trabalhos
+
+Entre números, o + soma. Se um dos lados é uma String, ele transforma o
+outro em texto e junta os dois. Como o cálculo anda da esquerda para a
+direita, a posição do texto muda tudo:
+
+    1 + 2 + "a"   // "3a"
+    "a" + 1 + 2   // "a12"
+    "a" + 3 * 4   // "a12"
+
+No primeiro, a soma acontece antes de aparecer um texto. No segundo, já há
+um texto desde o começo. No terceiro, a multiplicação vem antes por
+precedência.
+
+Qualquer valor pode ser juntado a um texto, inclusive true, objetos e null,
+que vira a palavra "null".
+
+Onde se erra: dois char somados dão um número, porque um char é um código
+por dentro:
+
+    'a' + 'b' + "c"   // "195c"

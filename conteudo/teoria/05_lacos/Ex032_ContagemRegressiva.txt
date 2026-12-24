@@ -1,0 +1,23 @@
+Continue enquanto
+
+A segunda parte do for é lida como "continue enquanto", e não como "pare
+quando". Se ela já começa falsa, o laço não dá nenhuma volta, e nada avisa.
+
+O passo pode ser qualquer mudança, para cima ou para baixo, de um em um ou
+não:
+
+    for (int i = 10; i > 0; i -= 4) {
+        IO.println(i);
+    }
+
+    // 10
+    // 6
+    // 2
+
+Repare que o 0 nem chegou a aparecer: depois do 2 veio o -2, e a condição
+ficou falsa. Uma condição com > é mais segura do que uma com !=, que aqui
+nunca pararia no ponto certo.
+
+Onde se erra: mudar a direção e esquecer uma das partes. Início, condição e
+passo precisam combinar. Se o passo se afasta do limite, o laço dá voltas
+demais.

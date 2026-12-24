@@ -1,0 +1,22 @@
+Só estes valores existem
+
+Com textos, um erro de digitação é um valor válido, e o programa segue com
+ele. Com um enum, só existem os valores da lista, e um nome errado nem
+compila.
+
+    enum Naipe {
+        OUROS, COPAS
+    }
+
+    Naipe.COPAS.name()                       // "COPAS"
+    Naipe.valueOf("COPAS") == Naipe.COPAS    // true
+    Naipe.valueOf("PAUS")                    // IllegalArgumentException
+
+Cada valor é um objeto único, criado uma vez. Por isso, aqui o == é seguro.
+
+O valueOf serve para o que vem de fora em forma de texto, e o values() dá
+todos eles, na ordem da lista.
+
+Onde se erra: um enum e um texto são tipos diferentes, mesmo que na tela
+apareçam iguais. Converta na entrada do programa e use o enum dali em
+diante.

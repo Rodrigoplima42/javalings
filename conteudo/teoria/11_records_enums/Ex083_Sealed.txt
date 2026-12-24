@@ -1,0 +1,29 @@
+Uma família fechada
+
+Uma interface comum pode ser implementada por qualquer classe, a qualquer
+momento. A sealed diz quem são todos, e isso permite ao switch conferir se
+nenhum ficou de fora, como em um enum. A diferença é que cada tipo leva os
+próprios dados.
+
+    sealed interface Pagamento permits Pix, Cartao {
+    }
+
+    record Pix(String chave) implements Pagamento {
+    }
+
+    record Cartao(int parcelas) implements Pagamento {
+    }
+
+    String resumo(Pagamento p) {
+        return switch (p) {
+            case Pix pix -> "pix para " + pix.chave();
+            case Cartao(int parcelas) -> "em " + parcelas + "x";
+        };
+    }
+
+    resumo(new Cartao(3))   // "em 3x"
+
+O segundo case mostra outra forma: abrir o record ali mesmo e pegar o campo.
+
+Quem implementa precisa ser final, sealed ou non-sealed, para a família
+continuar controlada. Um record já é final.

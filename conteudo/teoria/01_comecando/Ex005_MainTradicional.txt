@@ -1,0 +1,16 @@
+O que há em volta do main
+
+Em Java, todo código fica dentro de uma classe. Na forma curta, que chegou
+de vez no Java 25, a classe existe do mesmo jeito, só que o Java a cria por
+você.
+
+Na forma antiga, cada palavra tem um papel: public deixa o main visível de
+fora, static permite chamá-lo sem criar um objeto, void diz que ele não
+devolve nada, e args recebe o que for digitado depois do nome do programa.
+
+System é uma classe, out é a saída padrão dela, e println é o método. Cada
+ponto entra em uma dessas partes.
+
+Onde se erra: maiúsculas contam. O costume ajuda a lembrar: classes começam
+com maiúscula, como String e System, e métodos e variáveis, com minúscula,
+como println. Os nomes compostos juntam as palavras assim: nomeCompleto.

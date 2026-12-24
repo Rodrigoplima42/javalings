@@ -1,0 +1,30 @@
+Regras que ninguém contorna
+
+Com o atributo private, toda mudança passa por um método, e é ali que a
+regra mora. Basta escrevê-la uma vez para que nenhum objeto fique em um
+estado impossível.
+
+Há três respostas comuns para um valor ruim: ignorar, ajustar ou lançar uma
+exceção. Ajustar é prender o valor dentro dos limites:
+
+    class Som {
+        private int volume;
+
+        void setVolume(int volume) {
+            this.volume = Math.clamp(volume, 0, 10);
+        }
+
+        int getVolume() {
+            return volume;
+        }
+    }
+
+    var radio = new Som();
+    radio.setVolume(99);
+    radio.getVolume()   // 10
+
+Ignorar em silêncio é simples, mas quem chamou não fica sabendo. Em
+programas maiores, o mais comum é a exceção, que você verá mais adiante.
+
+Onde se erra: conferir no método e esquecer o construtor. A regra precisa
+valer nas duas portas.

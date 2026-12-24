@@ -1,0 +1,26 @@
+Substituir ou criar outro
+
+Para substituir um método herdado, o nome e os tipos dos parâmetros precisam
+ser exatamente os mesmos. Com qualquer diferença, a filha fica com dois
+métodos: o herdado e o novo.
+
+    class Ave {
+        String som() {
+            return "piu";
+        }
+    }
+
+    class Galo extends Ave {
+        String som(int vezes) {
+            return "cocoricó";
+        }
+    }
+
+    new Galo().som()   // "piu"
+
+Isso compila e roda, só que com a versão errada. O @Override é um pedido de
+conferência: se não houver nada para substituir, o compilador avisa. Ele não
+muda o funcionamento, e por isso muita gente o esquece. Use sempre.
+
+Onde se erra: em Java, maiúsculas fazem parte do nome. É a causa mais comum
+da mensagem method does not override or implement a method from a supertype.

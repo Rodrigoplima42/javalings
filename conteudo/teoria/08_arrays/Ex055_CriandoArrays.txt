@@ -1,0 +1,18 @@
+Uma fila de lugares iguais
+
+Um array reserva, de uma vez, uma quantidade fixa de lugares do mesmo tipo,
+um ao lado do outro. O tamanho não muda depois. Se você ainda não tem os
+valores, pode criar só os lugares:
+
+    int[] zeros = new int[3];
+    zeros[2]                  // 0
+    Arrays.toString(zeros)    // "[0, 0, 0]"
+
+Os lugares nascem com um valor padrão: 0 para números, false para boolean e
+null para textos e outros objetos.
+
+A lista entre chaves, sem mais nada, só vale na declaração. Em outros pontos
+do programa, é preciso dizer o tipo: new int[] {1, 2}.
+
+Onde se erra: imprimir o array direto mostra algo como [I@6d06d69c, e não os
+valores. Para vê-los, use Arrays.toString.

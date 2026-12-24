@@ -1,0 +1,17 @@
+Escolher um valor
+
+O if escolhe o que fazer. O ternário escolhe um valor, e por isso pode ficar
+no meio de uma expressão, onde um if não cabe.
+
+    int itens = 1;
+    itens + (itens == 1 ? " item" : " itens")   // "1 item"
+
+Como o resultado precisa existir nos dois casos, as duas partes são
+obrigatórias. O ? introduz a primeira, e o : separa a segunda.
+
+Os parênteses no exemplo são necessários: o ternário é um dos últimos na
+ordem das contas. Sem eles, o Java faria a soma com itens antes de comparar.
+
+Onde se erra: usá-lo para tudo. Um ternário dentro de outro é difícil de
+ler, e um if comum fica melhor. Ele é bom para escolhas curtas, que cabem em
+uma linha.
