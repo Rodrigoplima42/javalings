@@ -16,6 +16,8 @@ quebrado ou incompleto: você conserta, salva e vê o resultado na hora.
 
 Precisa do JDK 25 ou mais novo. Não há mais nada para instalar.
 
+**Para ler ou imprimir:** a teoria deste curso também está em uma [apostila em PDF](https://github.com/Rodrigoplima42/buglings-curse/blob/main/pdf/apostila-java.pdf), com desenhos. A numeração é a mesma dos exercícios.
+
 ## Como usar
 
 ```sh
